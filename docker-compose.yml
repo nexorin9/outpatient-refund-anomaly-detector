@@ -1,0 +1,38 @@
+# Outpatient Refund Anomaly Detector - Docker Compose
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: refund-anomaly-api
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - API_PORT=3000
+      - OCR_ENGINE=tesseract
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/api/health', (r) => process.exit(r.statusCode === 200 ? 0 : 1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: refund-anomaly-cli
+    profiles:
+      - cli
+    command: ["node", "dist/cli.js", "--help"]
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs

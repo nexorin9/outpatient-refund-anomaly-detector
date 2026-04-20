@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>门诊退费异常检测报告</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f7fa;
+    }
+    /* Header with logo */
+    .report-header {
+      background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+      color: white;
+      padding: 24px 30px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+    }
+    .report-header .logo-placeholder {
+      width: 60px;
+      height: 60px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-right: 20px;
+    }
+    .report-header h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .report-header .subtitle {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+    .report-header .meta {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-top: 12px;
+    }
+    /* Stat cards */
+    .stat-card {
+      border-left: 4px solid #0d6efd;
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .stat-card:hover {
+      transform: translateY(-2px);
+    }
+    .stat-card.danger {
+      border-left-color: #dc3545;
+    }
+    .stat-card.success {
+      border-left-color: #28a745;
+    }
+    .stat-card h5 {
+      color: #7f8c8d;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .stat-card .value {
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .card {
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      border: none;
+    }
+    .card-header {
+      background: white;
+      border-bottom: 2px solid #e9ecef;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+    .table-danger {
+      background-color: #fff5f5;
+    }
+    .badge-anomaly {
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-equal_refund { background: #e74c3c; color: white; }
+    .badge-high_freq_refund { background: #f39c12; color: white; }
+    .badge-refund_then_charge { background: #9b59b6; color: white; }
+    .badge-large_refund { background: #e67e22; color: white; }
+    .badge-abnormal_time { background: #3498db; color: white; }
+    /* Enhanced timeline */
+    .timeline {
+      border-left: 3px solid #3498db;
+      padding-left: 25px;
+      margin-left: 5px;
+    }
+    .timeline-item {
+      position: relative;
+      padding-bottom: 24px;
+      padding-left: 20px;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -29px;
+      top: 4px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #3498db;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 2px #3498db;
+    }
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+    .timeline-date {
+      font-size: 12px;
+      color: #7f8c8d;
+      margin-bottom: 4px;
+    }
+    .timeline-content {
+      background: #f8f9fa;
+      padding: 12px 16px;
+      border-radius: 6px;
+      border-left: 3px solid #3498db;
+    }
+    .timeline-patient {
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 4px;
+    }
+    .timeline-desc {
+      font-size: 13px;
+      color: #5d6d7e;
+      margin: 0;
+    }
+    .text-danger { color: #dc3545 !important; }
+    .text-success { color: #28a745 !important; }
+    /* Print-friendly styles */
+    @media print {
+      .no-print { display: none !important; }
+      body { font-size: 11px; background: white; padding: 0; }
+      .card { box-shadow: none; border: 1px solid #dee2e6; break-inside: avoid; }
+      .report-header { background: #2c3e50 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .stat-card:hover { transform: none; }
+      .timeline-item::before { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container-fluid py-4">
+    <!-- Enhanced Header with Logo -->
+    <div class="report-header">
+      <div class="d-flex align-items-center">
+        <div class="logo-placeholder no-print">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 12l2 2 4-4"/>
+            <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h1>门诊退费异常模式检测报告</h1>
+          <div class="subtitle">Outpatient Refund Anomaly Detection System</div>
+          <div class="meta">检测时间: <span id="processedAt">-</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="row mb-4" id="statsCards">
+      <!-- Dynamic content inserted here -->
+    </div>
+
+    <!-- Charts -->
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-header">异常类型分布（柱状图）</div>
+          <div class="card-body">
+            <canvas id="typeChart"></canvas>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-header">科室分布（饼图）</div>
+          <div class="card-body">
+            <canvas id="deptChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search and Filter Bar -->
+    <div class="row mb-4 no-print">
+      <div class="col-12">
+        <div class="card">
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-4">
+                <input type="text" class="form-control" id="searchInput" placeholder="搜索患者ID、科室...">
+              </div>
+              <div class="col-md-3">
+                <select class="form-select" id="filterType">
+                  <option value="">全部类型</option>
+                  <option value="equal_refund">等额退费</option>
+                  <option value="high_freq_refund">高频退费</option>
+                  <option value="refund_then_charge">退费后立即再缴费</option>
+                  <option value="large_refund">大额退费</option>
+                </select>
+              </div>
+              <div class="col-md-3">
+                <select class="form-select" id="filterDept">
+                  <option value="">全部科室</option>
+                </select>
+              </div>
+              <div class="col-md-2">
+                <button class="btn btn-outline-secondary w-100" id="exportCsvBtn" title="导出CSV">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  导出CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Anomalies Table -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="card">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span>可疑患者清单</span>
+            <span class="badge bg-primary" id="filteredCount">0</span>
+          </div>
+          <div class="card-body table-responsive" id="anomaliesTable">
+            <!-- Dynamic content inserted here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Patient Detail Section (hidden by default) -->
+    <div class="row mb-4" id="patientDetailSection" style="display: none;">
+      <div class="col-12">
+        <div class="card border-warning">
+          <div class="card-header bg-warning text-dark d-flex justify-content-between align-items-center">
+            <span>患者详情: <span id="detailPatientId"></span></span>
+            <button class="btn btn-sm btn-outline-dark" id="closeDetailBtn">关闭</button>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-6">
+                <h6 class="text-muted mb-3">该患者所有异常记录</h6>
+                <div class="table-responsive">
+                  <table class="table table-sm table-hover">
+                    <thead>
+                      <tr>
+                        <th>异常类型</th>
+                        <th>科室</th>
+                        <th>退费金额</th>
+                        <th>时间</th>
+                        <th>描述</th>
+                      </tr>
+                    </thead>
+                    <tbody id="patientAnomaliesTable">
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <h6 class="text-muted mb-3">异常时间线</h6>
+                <div class="timeline" id="patientTimeline">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="row">
+      <div class="col-12">
+        <div class="card">
+          <div class="card-header">异常事件时间线</div>
+          <div class="card-body">
+            <div class="timeline" id="timeline">
+              <!-- Dynamic content inserted here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="row mt-4">
+      <div class="col-12 text-center text-muted">
+        <p class="mb-0">门诊退费异常检测系统</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Type labels in Chinese
+    const TYPE_LABELS = {
+      equal_refund: '等额退费',
+      high_freq_refund: '高频退费',
+      refund_then_charge: '退费后立即再缴费',
+      large_refund: '大额退费',
+      abnormal_time: '异常时间模式'
+    };
+
+    // Report data (injected from TypeScript)
+    window.reportData = {{REPORT_DATA_PLACEHOLDER}};
+
+    // Filtered data state
+    let filteredAnomalies = [];
+
+    function init() {
+      const data = window.reportData;
+      if (!data) return;
+
+      // Set processed time
+      document.getElementById('processedAt').textContent = data.processedAt || '-';
+
+      // Initialize filtered anomalies
+      filteredAnomalies = data.anomalies || [];
+
+      // Build stats cards
+      buildStatsCards(data.stats);
+
+      // Initialize charts
+      if (data.stats) {
+        initTypeChart(data.stats.byType || {});
+        initDeptChart(data.stats.byDepartment || {});
+        // Populate department filter
+        populateDeptFilter(Object.keys(data.stats.byDepartment || {}));
+      }
+
+      // Build anomalies table
+      buildAnomaliesTable(filteredAnomalies);
+
+      // Build timeline
+      buildTimeline(filteredAnomalies);
+
+      // Setup event listeners
+      setupEventListeners();
+    }
+
+    function setupEventListeners() {
+      // Search input
+      document.getElementById('searchInput').addEventListener('input', applyFilters);
+
+      // Filter selects
+      document.getElementById('filterType').addEventListener('change', applyFilters);
+      document.getElementById('filterDept').addEventListener('change', applyFilters);
+
+      // Export CSV button
+      document.getElementById('exportCsvBtn').addEventListener('click', exportToCsv);
+
+      // Close detail button
+      document.getElementById('closeDetailBtn').addEventListener('click', closePatientDetail);
+    }
+
+    function populateDeptFilter(departments) {
+      const select = document.getElementById('filterDept');
+      departments.sort().forEach(dept => {
+        const option = document.createElement('option');
+        option.value = dept;
+        option.textContent = dept;
+        select.appendChild(option);
+      });
+    }
+
+    function applyFilters() {
+      const data = window.reportData;
+      if (!data || !data.anomalies) return;
+
+      const searchText = document.getElementById('searchInput').value.toLowerCase().trim();
+      const typeFilter = document.getElementById('filterType').value;
+      const deptFilter = document.getElementById('filterDept').value;
+
+      filteredAnomalies = data.anomalies.filter(a => {
+        // Search filter
+        if (searchText) {
+          const patientMatch = (a.patientId || '').toLowerCase().includes(searchText);
+          const deptMatch = (a.department || '').toLowerCase().includes(searchText);
+          const descMatch = (a.description || '').toLowerCase().includes(searchText);
+          if (!patientMatch && !deptMatch && !descMatch) return false;
+        }
+
+        // Type filter
+        if (typeFilter && a.anomalyType !== typeFilter) return false;
+
+        // Department filter
+        if (deptFilter && a.department !== deptFilter) return false;
+
+        return true;
+      });
+
+      // Update UI
+      buildAnomaliesTable(filteredAnomalies);
+      buildTimeline(filteredAnomalies);
+      document.getElementById('filteredCount').textContent = filteredAnomalies.length;
+
+      // Close detail section if open (since data changed)
+      closePatientDetail();
+    }
+
+    function buildStatsCards(stats) {
+      const container = document.getElementById('statsCards');
+      const total = stats.totalAnomalies || 0;
+      const byType = stats.byType || {};
+
+      const cards = [
+        { label: '总异常数', value: total, danger: total > 0 },
+        { label: '等额退费', value: byType.equal_refund || 0, danger: byType.equal_refund > 0 },
+        { label: '高频退费', value: byType.high_freq_refund || 0, danger: byType.high_freq_refund > 0 },
+        { label: '大额退费', value: byType.large_refund || 0, danger: byType.large_refund > 0 }
+      ];
+
+      container.innerHTML = cards.map(c => `
+        <div class="col-md-3">
+          <div class="card stat-card ${c.danger ? 'danger' : 'success'} mb-3">
+            <div class="card-body">
+              <h5 class="card-title">${c.label}</h5>
+              <h2 class="value ${c.danger ? 'text-danger' : 'text-success'}">${c.value}</h2>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function initTypeChart(byType) {
+      const labels = Object.keys(byType).map(k => TYPE_LABELS[k] || k);
+      const data = Object.values(byType);
+      const colors = data.map((v, i) => v > 0 ? `hsl(${(i * 60) % 360}, 70%, 50%)` : 'rgba(200,200,200,0.5)');
+
+      new Chart(document.getElementById('typeChart'), {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: '异常数量',
+            data,
+            backgroundColor: colors
+          }]
+        },
+        options: {
+          responsive: true,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true } }
+        }
+      });
+    }
+
+    function initDeptChart(byDepartment) {
+      const labels = Object.keys(byDepartment);
+      const data = Object.values(byDepartment);
+      const colors = labels.map((_, i) => `hsl(${(i * 40) % 360}, 70%, 50%)`);
+
+      new Chart(document.getElementById('deptChart'), {
+        type: 'pie',
+        data: {
+          labels,
+          datasets: [{
+            label: '异常数量',
+            data,
+            backgroundColor: colors
+          }]
+        },
+        options: { responsive: true }
+      });
+    }
+
+    function buildAnomaliesTable(anomalies) {
+      const container = document.getElementById('anomaliesTable');
+
+      if (!anomalies || anomalies.length === 0) {
+        container.innerHTML = '<p class="text-success">未检测到异常</p>';
+        document.getElementById('filteredCount').textContent = '0';
+        return;
+      }
+
+      const rows = anomalies.map((a, idx) => `
+        <tr class="table-danger" style="cursor: pointer;" onclick="showPatientDetail('${escapeHtml(a.patientId || '')}')">
+          <td>${escapeHtml(a.patientId || '-')}</td>
+          <td><span class="badge badge-anomaly badge-${a.anomalyType || 'unknown'}">${TYPE_LABELS[a.anomalyType] || a.anomalyType || '-'}</span></td>
+          <td>${escapeHtml(a.department || '-')}</td>
+          <td>${a.description || '-'}</td>
+          <td>${escapeHtml(a.timestamp || '-')}</td>
+        </tr>
+      `).join('\n');
+
+      container.innerHTML = `
+        <table class="table table-sm table-hover">
+          <thead>
+            <tr>
+              <th>患者ID</th>
+              <th>异常类型</th>
+              <th>科室</th>
+              <th>描述</th>
+              <th>时间</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows}
+          </tbody>
+        </table>
+        <small class="text-muted">共 ${anomalies.length} 条异常记录（点击行查看详情）</small>
+      `;
+    }
+
+    function showPatientDetail(patientId) {
+      const data = window.reportData;
+      if (!data || !data.anomalies) return;
+
+      // Get all anomalies for this patient
+      const patientAnomalies = data.anomalies.filter(a => a.patientId === patientId);
+
+      if (patientAnomalies.length === 0) return;
+
+      // Update detail header
+      document.getElementById('detailPatientId').textContent = patientId;
+
+      // Build patient anomalies table
+      const tableBody = document.getElementById('patientAnomaliesTable');
+      tableBody.innerHTML = patientAnomalies.map(a => `
+        <tr>
+          <td><span class="badge badge-anomaly badge-${a.anomalyType || 'unknown'}">${TYPE_LABELS[a.anomalyType] || a.anomalyType || '-'}</span></td>
+          <td>${escapeHtml(a.department || '-')}</td>
+          <td>${a.description ? a.description.match(/[\d.]+/) ? parseFloat(a.description.match(/[\d.]+/)[0]).toFixed(2) : '-' : '-'}</td>
+          <td>${escapeHtml(a.timestamp || '-')}</td>
+          <td>${escapeHtml(a.description || '-')}</td>
+        </tr>
+      `).join('');
+
+      // Build patient timeline
+      const timeline = document.getElementById('patientTimeline');
+      const sorted = [...patientAnomalies]
+        .filter(a => a.timestamp)
+        .sort((a, b) => (a.timestamp || '').localeCompare(b.timestamp || ''));
+
+      if (sorted.length === 0) {
+        timeline.innerHTML = '<p class="text-muted">无可用时间信息</p>';
+      } else {
+        timeline.innerHTML = sorted.map(a => `
+          <div class="timeline-item">
+            <div class="timeline-date">${escapeHtml(a.timestamp || '-')}</div>
+            <div class="timeline-content">
+              <div class="timeline-patient">
+                <span class="badge badge-anomaly badge-${a.anomalyType || 'unknown'}">${TYPE_LABELS[a.anomalyType] || a.anomalyType || '-'}</span>
+              </div>
+              <p class="timeline-desc">${escapeHtml(a.description || '-')}</p>
+              <small class="text-muted">科室: ${escapeHtml(a.department || '-')}</small>
+            </div>
+          </div>
+        `).join('\n');
+      }
+
+      // Show detail section
+      document.getElementById('patientDetailSection').style.display = 'block';
+
+      // Scroll to detail section
+      document.getElementById('patientDetailSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function closePatientDetail() {
+      document.getElementById('patientDetailSection').style.display = 'none';
+    }
+
+    function exportToCsv() {
+      const anomalies = filteredAnomalies;
+      if (!anomalies || anomalies.length === 0) {
+        alert('无数据可导出');
+        return;
+      }
+
+      // CSV headers
+      const headers = ['患者ID', '异常类型', '科室', '描述', '时间'];
+
+      // CSV rows
+      const rows = anomalies.map(a => [
+        escapeCsv(a.patientId || '-'),
+        escapeCsv(TYPE_LABELS[a.anomalyType] || a.anomalyType || '-'),
+        escapeCsv(a.department || '-'),
+        escapeCsv(a.description || '-'),
+        escapeCsv(a.timestamp || '-')
+      ]);
+
+      // Build CSV content
+      const csvContent = [
+        headers.join(','),
+        ...rows.map(r => r.join(','))
+      ].join('\n');
+
+      // Download file
+      const blob = new Blob(['\ufeff' + csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `异常清单_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    }
+
+    function escapeCsv(text) {
+      if (text === null || text === undefined) return '';
+      const str = String(text);
+      if (str.includes(',') || str.includes('"') || str.includes('\n')) {
+        return '"' + str.replace(/"/g, '""') + '"';
+      }
+      return str;
+    }
+
+    function buildTimeline(anomalies) {
+      const container = document.getElementById('timeline');
+
+      if (!anomalies || anomalies.length === 0) {
+        container.innerHTML = '<p class="text-success">无时间线数据</p>';
+        return;
+      }
+
+      const sorted = [...anomalies]
+        .filter(a => a.timestamp)
+        .sort((a, b) => (a.timestamp || '').localeCompare(b.timestamp || ''));
+
+      if (sorted.length === 0) {
+        container.innerHTML = '<p class="text-muted">无可用时间信息</p>';
+        return;
+      }
+
+      container.innerHTML = sorted.map(a => `
+        <div class="timeline-item" style="cursor: pointer;" onclick="showPatientDetail('${escapeHtml(a.patientId || '')}')">
+          <div class="timeline-date">${escapeHtml(a.timestamp || '-')}</div>
+          <div class="timeline-content">
+            <div class="timeline-patient">
+              患者: ${escapeHtml(a.patientId || '-')}
+              <span class="badge badge-anomaly badge-${a.anomalyType || 'unknown'} ms-2">${TYPE_LABELS[a.anomalyType] || a.anomalyType || '-'}</span>
+            </div>
+            <p class="timeline-desc">${escapeHtml(a.description || '-')}</p>
+            <small class="text-muted">科室: ${escapeHtml(a.department || '-')}</small>
+          </div>
+        </div>
+      `).join('\n');
+    }
+
+    function escapeHtml(text) {
+      if (typeof text !== 'string') return text;
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    // Initialize on DOM ready
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

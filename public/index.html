@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>门诊退费异常检测 - Web 控制台</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    body {
+      background-color: #f5f7fa;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+    }
+    .card {
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .stats-card {
+      text-align: center;
+      padding: 20px;
+    }
+    .stats-card .number {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #dc3545;
+    }
+    .stats-card .label {
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+    .chart-container {
+      position: relative;
+      height: 300px;
+    }
+    #loading {
+      display: none;
+      text-align: center;
+      padding: 40px;
+    }
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 4px solid #f3f3f3;
+      border-top: 4px solid #dc3545;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .error-message {
+      color: #dc3545;
+      padding: 10px;
+      border-radius: 4px;
+      background-color: #f8d7da;
+      margin-top: 10px;
+      display: none;
+    }
+    .success-message {
+      color: #155724;
+      padding: 10px;
+      border-radius: 4px;
+      background-color: #d1e7dd;
+      margin-top: 10px;
+      display: none;
+    }
+    .table-container {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    .anomaly-badge {
+      font-size: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="mb-4 text-center">门诊退费异常模式检测系统</h1>
+    <h4 class="text-muted text-center mb-4">Web 控制台</h4>
+
+    <!-- 上传表单 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">上传退费数据</h5>
+        <form id="uploadForm">
+          <div class="mb-3">
+            <label for="jsonFile" class="form-label">选择 JSON 文件</label>
+            <input type="file" class="form-control" id="jsonFile" accept=".json" required>
+            <div class="form-text">请上传包含退费记录的 JSON 文件</div>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn">
+            <span id="submitText">开始分析</span>
+            <span id="submitSpinner" class="spinner-border spinner-border-sm ms-2" style="display: none;"></span>
+          </button>
+        </form>
+        <div id="errorMessage" class="error-message"></div>
+        <div id="successMessage" class="success-message"></div>
+      </div>
+    </div>
+
+    <!-- 加载状态 -->
+    <div id="loading">
+      <div class="spinner"></div>
+      <p class="mt-3">正在分析数据，请稍候...</p>
+    </div>
+
+    <!-- 统计卡片 -->
+    <div class="row" id="statsSection" style="display: none;">
+      <div class="col-md-3">
+        <div class="card stats-card">
+          <div class="number" id="totalAnomalies">0</div>
+          <div class="label">异常总数</div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card stats-card">
+          <div class="number" id="equalRefundCount">0</div>
+          <div class="label">等额退费</div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card stats-card">
+          <div class="number" id="highFreqCount">0</div>
+          <div class="label">高频退费</div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card stats-card">
+          <div class="number" id="largeRefundCount">0</div>
+          <div class="label">大额退费</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 图表区域 -->
+    <div class="row" id="chartsSection" style="display: none;">
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">异常类型分布</h5>
+            <div class="chart-container">
+              <canvas id="typeChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">科室异常分布</h5>
+            <div class="chart-container">
+              <canvas id="departmentChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 异常详情表格 -->
+    <div class="card" id="tableSection" style="display: none;">
+      <div class="card-body">
+        <h5 class="card-title">可疑患者清单</h5>
+        <div class="table-responsive table-container">
+          <table class="table table-striped table-hover">
+            <thead class="table-dark">
+              <tr>
+                <th>患者ID</th>
+                <th>异常类型</th>
+                <th>科室</th>
+                <th>描述</th>
+                <th>时间</th>
+              </tr>
+            </thead>
+            <tbody id="anomalyTableBody">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = 'http://localhost:3000/api';
+
+    // Chart instances
+    let typeChart = null;
+    let departmentChart = null;
+
+    // Anomaly type mapping
+    const anomalyTypeNames = {
+      'equal_refund': '等额退费',
+      'high_freq_refund': '高频退费',
+      'refund_then_charge': '退费后立即再缴费',
+      'large_refund': '大额退费',
+      'abnormal_time': '异常时间'
+    };
+
+    const anomalyTypeColors = {
+      'equal_refund': '#dc3545',
+      'high_freq_refund': '#fd7e14',
+      'refund_then_charge': '#ffc107',
+      'large_refund': '#28a745',
+      'abnormal_time': '#6f42c1'
+    };
+
+    // Form submission
+    document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const fileInput = document.getElementById('jsonFile');
+      const file = fileInput.files[0];
+
+      if (!file) {
+        showError('请选择文件');
+        return;
+      }
+
+      // Show loading
+      showLoading(true);
+      hideMessages();
+
+      try {
+        // Read file content
+        const fileContent = await readFileAsText(file);
+        const refundData = JSON.parse(fileContent);
+
+        // Validate data structure
+        if (!Array.isArray(refundData)) {
+          throw new Error('文件格式错误：需要包含退费记录数组');
+        }
+
+        // Send to API
+        const response = await fetch(`${API_BASE}/analyze`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ data: refundData })
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          showSuccess(`分析完成，发现 ${result.result.stats.totalAnomalies} 个异常`);
+          displayResults(result.result);
+        } else {
+          throw new Error(result.error || '分析失败');
+        }
+      } catch (error) {
+        showError(error.message || '上传失败，请检查文件格式和网络连接');
+      } finally {
+        showLoading(false);
+      }
+    });
+
+    function readFileAsText(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = () => reject(reader.error);
+        reader.readAsText(file);
+      });
+    }
+
+    function showLoading(show) {
+      document.getElementById('loading').style.display = show ? 'block' : 'none';
+      document.getElementById('submitBtn').disabled = show;
+      if (show) {
+        document.getElementById('submitSpinner').style.display = 'inline-block';
+        document.getElementById('submitText').textContent = '分析中...';
+      } else {
+        document.getElementById('submitSpinner').style.display = 'none';
+        document.getElementById('submitText').textContent = '开始分析';
+      }
+    }
+
+    function showError(message) {
+      const el = document.getElementById('errorMessage');
+      el.textContent = message;
+      el.style.display = 'block';
+    }
+
+    function showSuccess(message) {
+      const el = document.getElementById('successMessage');
+      el.textContent = message;
+      el.style.display = 'block';
+    }
+
+    function hideMessages() {
+      document.getElementById('errorMessage').style.display = 'none';
+      document.getElementById('successMessage').style.display = 'none';
+    }
+
+    function displayResults(result) {
+      // Show stats section
+      document.getElementById('statsSection').style.display = 'flex';
+      document.getElementById('chartsSection').style.display = 'flex';
+      document.getElementById('tableSection').style.display = 'block';
+
+      // Update stats
+      document.getElementById('totalAnomalies').textContent = result.stats.totalAnomalies;
+      document.getElementById('equalRefundCount').textContent = result.stats.byType.equal_refund || 0;
+      document.getElementById('highFreqCount').textContent = result.stats.byType.high_freq_refund || 0;
+      document.getElementById('largeRefundCount').textContent = result.stats.byType.large_refund || 0;
+
+      // Render charts
+      renderTypeChart(result.stats);
+      renderDepartmentChart(result.stats);
+
+      // Render table
+      renderAnomalyTable(result.anomalies);
+    }
+
+    function renderTypeChart(stats) {
+      const types = Object.keys(stats.byType).filter(t => stats.byType[t] > 0);
+      const values = types.map(t => stats.byType[t]);
+      const colors = types.map(t => anomalyTypeColors[t] || '#6c757d');
+      const labels = types.map(t => anomalyTypeNames[t] || t);
+
+      if (typeChart) {
+        typeChart.destroy();
+      }
+
+      const ctx = document.getElementById('typeChart').getContext('2d');
+      typeChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: '异常数量',
+            data: values,
+            backgroundColor: colors,
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: {
+                stepSize: 1
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function renderDepartmentChart(stats) {
+      const departments = Object.keys(stats.byDepartment);
+      const values = departments.map(d => stats.byDepartment[d]);
+
+      if (departmentChart) {
+        departmentChart.destroy();
+      }
+
+      const ctx = document.getElementById('departmentChart').getContext('2d');
+      departmentChart = new Chart(ctx, {
+        type: 'pie',
+        data: {
+          labels: departments,
+          datasets: [{
+            data: values,
+            backgroundColor: [
+              '#dc3545', '#fd7e14', '#ffc107', '#28a745', '#20c997',
+              '#17a2b8', '#6f42c1', '#e83e8c', '#343a40', '#6610f2'
+            ],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'right'
+            }
+          }
+        }
+      });
+    }
+
+    function renderAnomalyTable(anomalies) {
+      const tbody = document.getElementById('anomalyTableBody');
+      tbody.innerHTML = '';
+
+      if (anomalies.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" class="text-center">未发现异常</td></tr>';
+        return;
+      }
+
+      anomalies.forEach(anomaly => {
+        const tr = document.createElement('tr');
+        const typeClass = anomalyTypeColors[anomaly.anomalyType] || '#6c757d';
+        const typeName = anomalyTypeNames[anomaly.anomalyType] || anomaly.anomalyType;
+
+        tr.innerHTML = `
+          <td><code>${escapeHtml(anomaly.patientId)}</code></td>
+          <td><span class="badge anomaly-badge" style="background-color: ${typeClass}">${escapeHtml(typeName)}</span></td>
+          <td>${escapeHtml(anomaly.department || '-')}</td>
+          <td>${escapeHtml(anomaly.description)}</td>
+          <td>${escapeHtml(anomaly.timestamp || '-')}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function escapeHtml(text) {
+      if (text === null || text === undefined) return '-';
+      const div = document.createElement('div');
+      div.textContent = String(text);
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>

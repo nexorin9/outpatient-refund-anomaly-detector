@@ -1,0 +1,56 @@
+# 门诊退费异常检测系统 - 规则阈值配置
+# 可通过 --config 参数指定此文件，运行时动态加载阈值，无需修改代码
+
+# 规则阈值配置
+rule_thresholds:
+  # 等额退费检测：连续退费次数 >= min_count 定义为异常
+  equal_refund:
+    min_count: 2
+
+  # 高频退费检测：7 天内退费次数 >= min_count 定义为异常
+  high_freq_refund:
+    days: 7
+    min_count: 3
+
+  # 退费后立即再缴费检测：时间间隔 <= minutes 定义为异常
+  refund_then_charge:
+    minutes: 5
+
+  # 大额退费检测：单笔退费 >= amount 元定义为异常
+  large_refund:
+    amount: 1000
+
+  # 异常时间模式检测：非工作时间退费占比 > ratio 定义为异常
+  abnormal_time:
+    work_start_hour: 6
+    work_end_hour: 22
+    ratio_threshold: 0.5
+
+# OCR 配置（可选，通过 --config 覆盖）
+ocr:
+  engine: "paddleocr"
+  use_angle_cls: true
+  lang: "ch"
+  use_gpu: false
+  det_db_thresh: 0.3
+  det_db_thresh_bin: 0.5
+  rec_batch_num: 6
+  max_time: 10
+
+# 模拟数据生成配置
+simulator:
+  normal_count: 100
+  anomaly_count: 80
+  departments:
+    - "内科"
+    - "外科"
+    - "儿科"
+    - "妇科"
+    - "骨科"
+    - "眼科"
+    - "耳鼻喉科"
+    - "皮肤科"
+    - "口腔科"
+    - "中医科"
+  patient_id_prefix: "P"
+  invoice_id_prefix: "INV"

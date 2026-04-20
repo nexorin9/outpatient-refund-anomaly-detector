@@ -1,0 +1,5582 @@
+[
+  {
+    "patient_id": "P000057",
+    "invoice_id": "INV0000000057",
+    "timestamp": "2024-01-06T12:45:46",
+    "department": "皮肤科",
+    "charge_amount": 1781.63,
+    "refund_amount": 1068.02,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 326.56
+      },
+      {
+        "name": "诊查费",
+        "amount": 69.34
+      },
+      {
+        "name": "检查费",
+        "amount": 679.6
+      },
+      {
+        "name": "治疗费",
+        "amount": 238.69
+      },
+      {
+        "name": "药品费",
+        "amount": 467.4400000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000056",
+    "invoice_id": "INV0000000056",
+    "timestamp": "2024-01-06T15:09:35",
+    "department": "皮肤科",
+    "charge_amount": 1684.3,
+    "refund_amount": 938.78,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 364.69
+      },
+      {
+        "name": "诊查费",
+        "amount": 295.75
+      },
+      {
+        "name": "检查费",
+        "amount": 171.44
+      },
+      {
+        "name": "治疗费",
+        "amount": 359.17
+      },
+      {
+        "name": "药品费",
+        "amount": 493.24999999999983
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000095",
+    "invoice_id": "INV0000000095",
+    "timestamp": "2024-01-10T10:05:52",
+    "department": "骨科",
+    "charge_amount": 1731.09,
+    "refund_amount": 1085.23,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 438.49
+      },
+      {
+        "name": "诊查费",
+        "amount": 589.84
+      },
+      {
+        "name": "检查费",
+        "amount": 209.04
+      },
+      {
+        "name": "化验费",
+        "amount": 150.4
+      },
+      {
+        "name": "材料费",
+        "amount": 343.31999999999994
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000129",
+    "invoice_id": "INV0000000164",
+    "timestamp": "2024-04-13T09:45:00",
+    "department": "妇科",
+    "charge_amount": 4390.81,
+    "refund_amount": 3803.55,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1274.41
+      },
+      {
+        "name": "诊查费",
+        "amount": 120.87
+      },
+      {
+        "name": "检查费",
+        "amount": 994.98
+      },
+      {
+        "name": "化验费",
+        "amount": 80.03
+      },
+      {
+        "name": "治疗费",
+        "amount": 1920.5200000000007
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000052",
+    "invoice_id": "INV0000000052",
+    "timestamp": "2024-01-06T17:11:00",
+    "department": "中医科",
+    "charge_amount": 1841.43,
+    "refund_amount": 828.51,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 271.52
+      },
+      {
+        "name": "诊查费",
+        "amount": 262.42
+      },
+      {
+        "name": "检查费",
+        "amount": 433.36
+      },
+      {
+        "name": "中药费",
+        "amount": 387.23
+      },
+      {
+        "name": "针灸费",
+        "amount": 486.9
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000101",
+    "invoice_id": "INV0000000101",
+    "timestamp": "2024-04-10T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 613.07,
+    "refund_amount": 613.07,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 254.78
+      },
+      {
+        "name": "诊查费",
+        "amount": 45.23
+      },
+      {
+        "name": "检查费",
+        "amount": 125.03
+      },
+      {
+        "name": "治疗费",
+        "amount": 58.61
+      },
+      {
+        "name": "药品费",
+        "amount": 129.42000000000007
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000109",
+    "invoice_id": "INV0000000117",
+    "timestamp": "2024-05-04T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 271.33,
+    "refund_amount": 271.33,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 40.54
+      },
+      {
+        "name": "诊查费",
+        "amount": 24.25
+      },
+      {
+        "name": "检查费",
+        "amount": 41.77
+      },
+      {
+        "name": "治疗费",
+        "amount": 65.06
+      },
+      {
+        "name": "药品费",
+        "amount": 99.70999999999998
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000060",
+    "invoice_id": "INV0000000060",
+    "timestamp": "2024-01-06T08:26:23",
+    "department": "耳鼻喉科",
+    "charge_amount": 377.96,
+    "refund_amount": 278.83,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 144.47
+      },
+      {
+        "name": "诊查费",
+        "amount": 94.12
+      },
+      {
+        "name": "检查费",
+        "amount": 13.42
+      },
+      {
+        "name": "治疗费",
+        "amount": 31.21
+      },
+      {
+        "name": "药品费",
+        "amount": 94.73999999999998
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000123",
+    "invoice_id": "INV0000000155",
+    "timestamp": "2024-04-24T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 660.49,
+    "refund_amount": 660.49,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 265.5
+      },
+      {
+        "name": "诊查费",
+        "amount": 191.17
+      },
+      {
+        "name": "检查费",
+        "amount": 89.29
+      },
+      {
+        "name": "治疗费",
+        "amount": 49.79
+      },
+      {
+        "name": "药品费",
+        "amount": 64.74000000000001
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000068",
+    "invoice_id": "INV0000000068",
+    "timestamp": "2024-01-07T08:59:59",
+    "department": "口腔科",
+    "charge_amount": 660.58,
+    "refund_amount": 415.94,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 164.16
+      },
+      {
+        "name": "诊查费",
+        "amount": 55.09
+      },
+      {
+        "name": "检查费",
+        "amount": 212.14
+      },
+      {
+        "name": "治疗费",
+        "amount": 70.65
+      },
+      {
+        "name": "材料费",
+        "amount": 158.54000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000093",
+    "invoice_id": "INV0000000093",
+    "timestamp": "2024-01-10T14:30:06",
+    "department": "耳鼻喉科",
+    "charge_amount": 406.41,
+    "refund_amount": 176.16,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 75.96
+      },
+      {
+        "name": "诊查费",
+        "amount": 137.39
+      },
+      {
+        "name": "检查费",
+        "amount": 64.96
+      },
+      {
+        "name": "治疗费",
+        "amount": 11.39
+      },
+      {
+        "name": "药品费",
+        "amount": 116.71000000000008
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000024",
+    "invoice_id": "INV0000000024",
+    "timestamp": "2024-01-03T09:42:29",
+    "department": "外科",
+    "charge_amount": 756.89,
+    "refund_amount": 561.51,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 324.24
+      },
+      {
+        "name": "手术费",
+        "amount": 209.13
+      },
+      {
+        "name": "检查费",
+        "amount": 108.04
+      },
+      {
+        "name": "化验费",
+        "amount": 13.21
+      },
+      {
+        "name": "材料费",
+        "amount": 102.26999999999998
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000017",
+    "invoice_id": "INV0000000017",
+    "timestamp": "2024-01-02T10:14:12",
+    "department": "骨科",
+    "charge_amount": 1019.77,
+    "refund_amount": 325.56,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 393.25
+      },
+      {
+        "name": "诊查费",
+        "amount": 104.43
+      },
+      {
+        "name": "检查费",
+        "amount": 198.15
+      },
+      {
+        "name": "化验费",
+        "amount": 155.49
+      },
+      {
+        "name": "材料费",
+        "amount": 168.44999999999993
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000051",
+    "invoice_id": "INV0000000051",
+    "timestamp": "2024-01-06T17:03:02",
+    "department": "妇科",
+    "charge_amount": 1069.72,
+    "refund_amount": 586.83,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 447.36
+      },
+      {
+        "name": "诊查费",
+        "amount": 27.67
+      },
+      {
+        "name": "检查费",
+        "amount": 54.04
+      },
+      {
+        "name": "化验费",
+        "amount": 202.79
+      },
+      {
+        "name": "治疗费",
+        "amount": 337.8600000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000081",
+    "invoice_id": "INV0000000081",
+    "timestamp": "2024-01-09T09:57:14",
+    "department": "外科",
+    "charge_amount": 1951.11,
+    "refund_amount": 1337.35,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 103.73
+      },
+      {
+        "name": "手术费",
+        "amount": 332.47
+      },
+      {
+        "name": "检查费",
+        "amount": 414.26
+      },
+      {
+        "name": "化验费",
+        "amount": 162.64
+      },
+      {
+        "name": "材料费",
+        "amount": 938.0099999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000110",
+    "invoice_id": "INV0000000119",
+    "timestamp": "2024-05-07T12:00:00",
+    "department": "眼科",
+    "charge_amount": 260.11,
+    "refund_amount": 260.11,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 111.69
+      },
+      {
+        "name": "诊查费",
+        "amount": 20.0
+      },
+      {
+        "name": "检查费",
+        "amount": 11.53
+      },
+      {
+        "name": "治疗费",
+        "amount": 50.31
+      },
+      {
+        "name": "手术费",
+        "amount": 66.58000000000001
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000107",
+    "invoice_id": "INV0000000114",
+    "timestamp": "2024-05-01T12:00:00",
+    "department": "妇科",
+    "charge_amount": 904.21,
+    "refund_amount": 904.21,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 298.06
+      },
+      {
+        "name": "诊查费",
+        "amount": 34.6
+      },
+      {
+        "name": "检查费",
+        "amount": 174.84
+      },
+      {
+        "name": "化验费",
+        "amount": 186.62
+      },
+      {
+        "name": "治疗费",
+        "amount": 210.09000000000003
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000091",
+    "invoice_id": "INV0000000091",
+    "timestamp": "2024-01-10T12:26:21",
+    "department": "内科",
+    "charge_amount": 1731.72,
+    "refund_amount": 1341.56,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 427.15
+      },
+      {
+        "name": "诊查费",
+        "amount": 347.77
+      },
+      {
+        "name": "检查费",
+        "amount": 248.28
+      },
+      {
+        "name": "化验费",
+        "amount": 25.83
+      },
+      {
+        "name": "药品费",
+        "amount": 682.6900000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000114",
+    "invoice_id": "INV0000000133",
+    "timestamp": "2024-04-25T09:00:00",
+    "department": "内科",
+    "charge_amount": 602.62,
+    "refund_amount": 322.16,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 102.61
+      },
+      {
+        "name": "诊查费",
+        "amount": 204.67
+      },
+      {
+        "name": "检查费",
+        "amount": 45.32
+      },
+      {
+        "name": "化验费",
+        "amount": 67.52
+      },
+      {
+        "name": "药品费",
+        "amount": 182.50000000000006
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000102",
+    "invoice_id": "INV0000000104",
+    "timestamp": "2024-04-15T16:00:00",
+    "department": "眼科",
+    "charge_amount": 233.57,
+    "refund_amount": 233.57,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 20.19
+      },
+      {
+        "name": "诊查费",
+        "amount": 25.47
+      },
+      {
+        "name": "检查费",
+        "amount": 64.54
+      },
+      {
+        "name": "治疗费",
+        "amount": 52.17
+      },
+      {
+        "name": "手术费",
+        "amount": 71.19999999999999
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000127",
+    "invoice_id": "INV0000000162",
+    "timestamp": "2024-04-11T16:45:00",
+    "department": "眼科",
+    "charge_amount": 2777.38,
+    "refund_amount": 2554.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1004.93
+      },
+      {
+        "name": "诊查费",
+        "amount": 41.4
+      },
+      {
+        "name": "检查费",
+        "amount": 551.84
+      },
+      {
+        "name": "治疗费",
+        "amount": 358.19
+      },
+      {
+        "name": "手术费",
+        "amount": 821.02
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000029",
+    "invoice_id": "INV0000000029",
+    "timestamp": "2024-01-03T08:06:46",
+    "department": "妇科",
+    "charge_amount": 1854.67,
+    "refund_amount": 1409.8,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 741.88
+      },
+      {
+        "name": "诊查费",
+        "amount": 331.41
+      },
+      {
+        "name": "检查费",
+        "amount": 307.84
+      },
+      {
+        "name": "化验费",
+        "amount": 187.03
+      },
+      {
+        "name": "治疗费",
+        "amount": 286.5099999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000145",
+    "invoice_id": "INV0000000180",
+    "timestamp": "2024-04-29T12:45:00",
+    "department": "内科",
+    "charge_amount": 2113.5,
+    "refund_amount": 2054.72,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 957.03
+      },
+      {
+        "name": "诊查费",
+        "amount": 283.51
+      },
+      {
+        "name": "检查费",
+        "amount": 241.75
+      },
+      {
+        "name": "化验费",
+        "amount": 32.8
+      },
+      {
+        "name": "药品费",
+        "amount": 598.4100000000001
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000114",
+    "invoice_id": "INV0000000134",
+    "timestamp": "2024-04-28T10:00:00",
+    "department": "骨科",
+    "charge_amount": 494.39,
+    "refund_amount": 439.38,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 90.17
+      },
+      {
+        "name": "诊查费",
+        "amount": 88.53
+      },
+      {
+        "name": "检查费",
+        "amount": 59.69
+      },
+      {
+        "name": "化验费",
+        "amount": 74.71
+      },
+      {
+        "name": "材料费",
+        "amount": 181.28999999999996
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000048",
+    "invoice_id": "INV0000000048",
+    "timestamp": "2024-01-05T09:30:49",
+    "department": "骨科",
+    "charge_amount": 92.32,
+    "refund_amount": 68.82,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 17.49
+      },
+      {
+        "name": "诊查费",
+        "amount": 18.8
+      },
+      {
+        "name": "检查费",
+        "amount": 13.54
+      },
+      {
+        "name": "化验费",
+        "amount": 10.74
+      },
+      {
+        "name": "材料费",
+        "amount": 31.75
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000113",
+    "invoice_id": "INV0000000130",
+    "timestamp": "2024-04-20T12:00:00",
+    "department": "骨科",
+    "charge_amount": 168.34,
+    "refund_amount": 127.21,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 64.64
+      },
+      {
+        "name": "诊查费",
+        "amount": 23.88
+      },
+      {
+        "name": "检查费",
+        "amount": 14.71
+      },
+      {
+        "name": "化验费",
+        "amount": 16.98
+      },
+      {
+        "name": "材料费",
+        "amount": 48.13000000000001
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000007",
+    "invoice_id": "INV0000000007",
+    "timestamp": "2024-01-01T09:28:04",
+    "department": "中医科",
+    "charge_amount": 118.48,
+    "refund_amount": 67.43,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 57.4
+      },
+      {
+        "name": "诊查费",
+        "amount": 20.27
+      },
+      {
+        "name": "检查费",
+        "amount": 12.39
+      },
+      {
+        "name": "中药费",
+        "amount": 12.46
+      },
+      {
+        "name": "针灸费",
+        "amount": 15.96
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000085",
+    "invoice_id": "INV0000000085",
+    "timestamp": "2024-01-09T09:36:16",
+    "department": "皮肤科",
+    "charge_amount": 1059.16,
+    "refund_amount": 532.17,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 138.43
+      },
+      {
+        "name": "诊查费",
+        "amount": 388.18
+      },
+      {
+        "name": "检查费",
+        "amount": 241.72
+      },
+      {
+        "name": "治疗费",
+        "amount": 86.09
+      },
+      {
+        "name": "药品费",
+        "amount": 204.73999999999992
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000106",
+    "invoice_id": "INV0000000111",
+    "timestamp": "2024-04-25T13:00:00",
+    "department": "内科",
+    "charge_amount": 484.73,
+    "refund_amount": 484.73,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 196.14
+      },
+      {
+        "name": "诊查费",
+        "amount": 87.2
+      },
+      {
+        "name": "检查费",
+        "amount": 31.03
+      },
+      {
+        "name": "化验费",
+        "amount": 34.15
+      },
+      {
+        "name": "药品费",
+        "amount": 136.21000000000004
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000054",
+    "invoice_id": "INV0000000054",
+    "timestamp": "2024-01-06T17:11:05",
+    "department": "骨科",
+    "charge_amount": 1565.24,
+    "refund_amount": 498.86,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 678.89
+      },
+      {
+        "name": "诊查费",
+        "amount": 54.49
+      },
+      {
+        "name": "检查费",
+        "amount": 352.14
+      },
+      {
+        "name": "化验费",
+        "amount": 16.97
+      },
+      {
+        "name": "材料费",
+        "amount": 462.75
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000090",
+    "invoice_id": "INV0000000090",
+    "timestamp": "2024-01-09T16:11:39",
+    "department": "耳鼻喉科",
+    "charge_amount": 1471.41,
+    "refund_amount": 1033.93,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 403.39
+      },
+      {
+        "name": "诊查费",
+        "amount": 24.12
+      },
+      {
+        "name": "检查费",
+        "amount": 245.47
+      },
+      {
+        "name": "治疗费",
+        "amount": 16.53
+      },
+      {
+        "name": "药品费",
+        "amount": 781.9000000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000001",
+    "invoice_id": "INV0000000001",
+    "timestamp": "2024-01-01T14:25:15",
+    "department": "口腔科",
+    "charge_amount": 1972.16,
+    "refund_amount": 1025.03,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 248.78
+      },
+      {
+        "name": "诊查费",
+        "amount": 830.81
+      },
+      {
+        "name": "检查费",
+        "amount": 240.89
+      },
+      {
+        "name": "治疗费",
+        "amount": 10.14
+      },
+      {
+        "name": "材料费",
+        "amount": 641.5400000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000108",
+    "invoice_id": "INV0000000116",
+    "timestamp": "2024-05-02T15:00:00",
+    "department": "皮肤科",
+    "charge_amount": 316.06,
+    "refund_amount": 316.06,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 138.82
+      },
+      {
+        "name": "诊查费",
+        "amount": 45.65
+      },
+      {
+        "name": "检查费",
+        "amount": 32.12
+      },
+      {
+        "name": "治疗费",
+        "amount": 45.71
+      },
+      {
+        "name": "药品费",
+        "amount": 53.76
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000094",
+    "invoice_id": "INV0000000094",
+    "timestamp": "2024-01-10T09:19:43",
+    "department": "口腔科",
+    "charge_amount": 956.49,
+    "refund_amount": 588.53,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 448.32
+      },
+      {
+        "name": "诊查费",
+        "amount": 108.54
+      },
+      {
+        "name": "检查费",
+        "amount": 168.15
+      },
+      {
+        "name": "治疗费",
+        "amount": 102.28
+      },
+      {
+        "name": "材料费",
+        "amount": 129.2
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000041",
+    "invoice_id": "INV0000000041",
+    "timestamp": "2024-01-05T12:49:18",
+    "department": "耳鼻喉科",
+    "charge_amount": 743.28,
+    "refund_amount": 562.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 224.73
+      },
+      {
+        "name": "诊查费",
+        "amount": 140.9
+      },
+      {
+        "name": "检查费",
+        "amount": 78.21
+      },
+      {
+        "name": "治疗费",
+        "amount": 107.42
+      },
+      {
+        "name": "药品费",
+        "amount": 192.01999999999998
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000125",
+    "invoice_id": "INV0000000160",
+    "timestamp": "2024-04-28T14:02:00",
+    "department": "骨科",
+    "charge_amount": 345.73,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 42.75
+      },
+      {
+        "name": "诊查费",
+        "amount": 134.66
+      },
+      {
+        "name": "检查费",
+        "amount": 55.71
+      },
+      {
+        "name": "化验费",
+        "amount": 33.35
+      },
+      {
+        "name": "材料费",
+        "amount": 79.26000000000002
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000019",
+    "invoice_id": "INV0000000019",
+    "timestamp": "2024-01-02T10:23:17",
+    "department": "骨科",
+    "charge_amount": 502.38,
+    "refund_amount": 312.32,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 80.09
+      },
+      {
+        "name": "诊查费",
+        "amount": 58.98
+      },
+      {
+        "name": "检查费",
+        "amount": 104.36
+      },
+      {
+        "name": "化验费",
+        "amount": 43.09
+      },
+      {
+        "name": "材料费",
+        "amount": 215.85999999999993
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000036",
+    "invoice_id": "INV0000000036",
+    "timestamp": "2024-01-04T14:43:38",
+    "department": "中医科",
+    "charge_amount": 1466.92,
+    "refund_amount": 697.18,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 76.71
+      },
+      {
+        "name": "诊查费",
+        "amount": 217.15
+      },
+      {
+        "name": "检查费",
+        "amount": 515.39
+      },
+      {
+        "name": "中药费",
+        "amount": 28.71
+      },
+      {
+        "name": "针灸费",
+        "amount": 628.9599999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000010",
+    "invoice_id": "INV0000000010",
+    "timestamp": "2024-01-01T12:42:59",
+    "department": "皮肤科",
+    "charge_amount": 827.23,
+    "refund_amount": 488.93,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 237.58
+      },
+      {
+        "name": "诊查费",
+        "amount": 198.23
+      },
+      {
+        "name": "检查费",
+        "amount": 140.25
+      },
+      {
+        "name": "治疗费",
+        "amount": 82.13
+      },
+      {
+        "name": "药品费",
+        "amount": 169.03999999999996
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000050",
+    "invoice_id": "INV0000000050",
+    "timestamp": "2024-01-05T11:42:29",
+    "department": "骨科",
+    "charge_amount": 1888.53,
+    "refund_amount": 1268.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 223.28
+      },
+      {
+        "name": "诊查费",
+        "amount": 300.52
+      },
+      {
+        "name": "检查费",
+        "amount": 519.35
+      },
+      {
+        "name": "化验费",
+        "amount": 268.01
+      },
+      {
+        "name": "材料费",
+        "amount": 577.37
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000117",
+    "invoice_id": "INV0000000143",
+    "timestamp": "2024-04-12T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 268.45,
+    "refund_amount": 268.45,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 74.92
+      },
+      {
+        "name": "诊查费",
+        "amount": 17.46
+      },
+      {
+        "name": "检查费",
+        "amount": 85.89
+      },
+      {
+        "name": "治疗费",
+        "amount": 32.28
+      },
+      {
+        "name": "药品费",
+        "amount": 57.89999999999996
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000126",
+    "invoice_id": "INV0000000161",
+    "timestamp": "2024-04-10T12:29:00",
+    "department": "外科",
+    "charge_amount": 2965.11,
+    "refund_amount": 2893.71,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 340.06
+      },
+      {
+        "name": "手术费",
+        "amount": 1048.2
+      },
+      {
+        "name": "检查费",
+        "amount": 650.83
+      },
+      {
+        "name": "化验费",
+        "amount": 201.31
+      },
+      {
+        "name": "材料费",
+        "amount": 724.71
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000003",
+    "invoice_id": "INV0000000003",
+    "timestamp": "2024-01-01T12:37:06",
+    "department": "内科",
+    "charge_amount": 1147.94,
+    "refund_amount": 535.81,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 325.32
+      },
+      {
+        "name": "诊查费",
+        "amount": 409.72
+      },
+      {
+        "name": "检查费",
+        "amount": 92.79
+      },
+      {
+        "name": "化验费",
+        "amount": 21.96
+      },
+      {
+        "name": "药品费",
+        "amount": 298.1500000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000015",
+    "invoice_id": "INV0000000015",
+    "timestamp": "2024-01-02T09:32:40",
+    "department": "皮肤科",
+    "charge_amount": 606.8,
+    "refund_amount": 443.58,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 300.44
+      },
+      {
+        "name": "诊查费",
+        "amount": 61.1
+      },
+      {
+        "name": "检查费",
+        "amount": 100.23
+      },
+      {
+        "name": "治疗费",
+        "amount": 52.73
+      },
+      {
+        "name": "药品费",
+        "amount": 92.29999999999998
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000069",
+    "invoice_id": "INV0000000069",
+    "timestamp": "2024-01-07T10:53:06",
+    "department": "耳鼻喉科",
+    "charge_amount": 292.11,
+    "refund_amount": 87.94,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 130.35
+      },
+      {
+        "name": "诊查费",
+        "amount": 27.18
+      },
+      {
+        "name": "检查费",
+        "amount": 20.63
+      },
+      {
+        "name": "治疗费",
+        "amount": 49.75
+      },
+      {
+        "name": "药品费",
+        "amount": 64.20000000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000113",
+    "invoice_id": "INV0000000129",
+    "timestamp": "2024-04-20T11:00:00",
+    "department": "外科",
+    "charge_amount": 554.17,
+    "refund_amount": 476.82,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 154.45
+      },
+      {
+        "name": "手术费",
+        "amount": 77.02
+      },
+      {
+        "name": "检查费",
+        "amount": 123.48
+      },
+      {
+        "name": "化验费",
+        "amount": 60.58
+      },
+      {
+        "name": "材料费",
+        "amount": 138.64
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000133",
+    "invoice_id": "INV0000000168",
+    "timestamp": "2024-04-17T15:00:00",
+    "department": "儿科",
+    "charge_amount": 3515.06,
+    "refund_amount": 3303.86,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 557.53
+      },
+      {
+        "name": "诊查费",
+        "amount": 1037.59
+      },
+      {
+        "name": "检查费",
+        "amount": 804.39
+      },
+      {
+        "name": "化验费",
+        "amount": 149.29
+      },
+      {
+        "name": "药品费",
+        "amount": 966.2599999999998
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000102",
+    "invoice_id": "INV0000000103",
+    "timestamp": "2024-04-13T16:00:00",
+    "department": "眼科",
+    "charge_amount": 233.57,
+    "refund_amount": 233.57,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 34.51
+      },
+      {
+        "name": "诊查费",
+        "amount": 14.49
+      },
+      {
+        "name": "检查费",
+        "amount": 15.52
+      },
+      {
+        "name": "治疗费",
+        "amount": 82.28
+      },
+      {
+        "name": "手术费",
+        "amount": 86.76999999999998
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000119",
+    "invoice_id": "INV0000000147",
+    "timestamp": "2024-04-16T11:00:00",
+    "department": "口腔科",
+    "charge_amount": 349.24,
+    "refund_amount": 349.24,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 34.16
+      },
+      {
+        "name": "诊查费",
+        "amount": 21.09
+      },
+      {
+        "name": "检查费",
+        "amount": 62.92
+      },
+      {
+        "name": "治疗费",
+        "amount": 95.85
+      },
+      {
+        "name": "材料费",
+        "amount": 135.22000000000006
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000121",
+    "invoice_id": "INV0000000151",
+    "timestamp": "2024-04-20T11:00:00",
+    "department": "皮肤科",
+    "charge_amount": 253.66,
+    "refund_amount": 253.66,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 52.93
+      },
+      {
+        "name": "诊查费",
+        "amount": 27.5
+      },
+      {
+        "name": "检查费",
+        "amount": 65.11
+      },
+      {
+        "name": "治疗费",
+        "amount": 19.97
+      },
+      {
+        "name": "药品费",
+        "amount": 88.14999999999999
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000008",
+    "invoice_id": "INV0000000008",
+    "timestamp": "2024-01-01T11:39:50",
+    "department": "皮肤科",
+    "charge_amount": 1404.39,
+    "refund_amount": 583.83,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 73.03
+      },
+      {
+        "name": "诊查费",
+        "amount": 106.08
+      },
+      {
+        "name": "检查费",
+        "amount": 225.99
+      },
+      {
+        "name": "治疗费",
+        "amount": 183.68
+      },
+      {
+        "name": "药品费",
+        "amount": 815.6100000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000112",
+    "invoice_id": "INV0000000125",
+    "timestamp": "2024-04-15T11:00:00",
+    "department": "儿科",
+    "charge_amount": 732.78,
+    "refund_amount": 550.73,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 25.92
+      },
+      {
+        "name": "诊查费",
+        "amount": 159.49
+      },
+      {
+        "name": "检查费",
+        "amount": 272.0
+      },
+      {
+        "name": "化验费",
+        "amount": 126.27
+      },
+      {
+        "name": "药品费",
+        "amount": 149.10000000000002
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000122",
+    "invoice_id": "INV0000000153",
+    "timestamp": "2024-04-22T11:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 382.1,
+    "refund_amount": 382.1,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 142.56
+      },
+      {
+        "name": "诊查费",
+        "amount": 31.82
+      },
+      {
+        "name": "检查费",
+        "amount": 101.88
+      },
+      {
+        "name": "治疗费",
+        "amount": 43.05
+      },
+      {
+        "name": "药品费",
+        "amount": 62.790000000000035
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000021",
+    "invoice_id": "INV0000000021",
+    "timestamp": "2024-01-03T16:13:50",
+    "department": "儿科",
+    "charge_amount": 1989.97,
+    "refund_amount": 1575.02,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 944.97
+      },
+      {
+        "name": "诊查费",
+        "amount": 344.14
+      },
+      {
+        "name": "检查费",
+        "amount": 271.7
+      },
+      {
+        "name": "化验费",
+        "amount": 206.15
+      },
+      {
+        "name": "药品费",
+        "amount": 223.01000000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000002",
+    "invoice_id": "INV0000000002",
+    "timestamp": "2024-01-01T09:02:09",
+    "department": "外科",
+    "charge_amount": 1983.87,
+    "refund_amount": 922.5,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 208.77
+      },
+      {
+        "name": "手术费",
+        "amount": 560.41
+      },
+      {
+        "name": "检查费",
+        "amount": 410.72
+      },
+      {
+        "name": "化验费",
+        "amount": 99.22
+      },
+      {
+        "name": "材料费",
+        "amount": 704.75
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000139",
+    "invoice_id": "INV0000000174",
+    "timestamp": "2024-04-23T16:17:00",
+    "department": "皮肤科",
+    "charge_amount": 3013.76,
+    "refund_amount": 2415.86,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 830.43
+      },
+      {
+        "name": "诊查费",
+        "amount": 773.54
+      },
+      {
+        "name": "检查费",
+        "amount": 389.32
+      },
+      {
+        "name": "治疗费",
+        "amount": 124.62
+      },
+      {
+        "name": "药品费",
+        "amount": 895.8500000000005
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000023",
+    "invoice_id": "INV0000000023",
+    "timestamp": "2024-01-03T11:38:21",
+    "department": "耳鼻喉科",
+    "charge_amount": 1485.16,
+    "refund_amount": 678.16,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 538.57
+      },
+      {
+        "name": "诊查费",
+        "amount": 379.74
+      },
+      {
+        "name": "检查费",
+        "amount": 20.88
+      },
+      {
+        "name": "治疗费",
+        "amount": 229.67
+      },
+      {
+        "name": "药品费",
+        "amount": 316.30000000000007
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000012",
+    "invoice_id": "INV0000000012",
+    "timestamp": "2024-01-02T12:27:47",
+    "department": "耳鼻喉科",
+    "charge_amount": 741.14,
+    "refund_amount": 518.81,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 71.39
+      },
+      {
+        "name": "诊查费",
+        "amount": 191.71
+      },
+      {
+        "name": "检查费",
+        "amount": 138.55
+      },
+      {
+        "name": "治疗费",
+        "amount": 121.24
+      },
+      {
+        "name": "药品费",
+        "amount": 218.24999999999994
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000112",
+    "invoice_id": "INV0000000127",
+    "timestamp": "2024-04-27T13:00:00",
+    "department": "中医科",
+    "charge_amount": 268.03,
+    "refund_amount": 157.3,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 12.63
+      },
+      {
+        "name": "诊查费",
+        "amount": 74.11
+      },
+      {
+        "name": "检查费",
+        "amount": 84.46
+      },
+      {
+        "name": "中药费",
+        "amount": 18.53
+      },
+      {
+        "name": "针灸费",
+        "amount": 78.29999999999997
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000105",
+    "invoice_id": "INV0000000109",
+    "timestamp": "2024-04-22T16:00:00",
+    "department": "皮肤科",
+    "charge_amount": 860.79,
+    "refund_amount": 860.79,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 292.46
+      },
+      {
+        "name": "诊查费",
+        "amount": 62.45
+      },
+      {
+        "name": "检查费",
+        "amount": 48.34
+      },
+      {
+        "name": "治疗费",
+        "amount": 171.15
+      },
+      {
+        "name": "药品费",
+        "amount": 286.39
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000115",
+    "invoice_id": "INV0000000137",
+    "timestamp": "2024-04-30T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 235.09,
+    "refund_amount": 198.04,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 78.73
+      },
+      {
+        "name": "诊查费",
+        "amount": 20.34
+      },
+      {
+        "name": "检查费",
+        "amount": 64.87
+      },
+      {
+        "name": "治疗费",
+        "amount": 30.89
+      },
+      {
+        "name": "药品费",
+        "amount": 40.260000000000005
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000111",
+    "invoice_id": "INV0000000121",
+    "timestamp": "2024-04-10T11:00:00",
+    "department": "眼科",
+    "charge_amount": 630.37,
+    "refund_amount": 427.59,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 11.74
+      },
+      {
+        "name": "诊查费",
+        "amount": 74.72
+      },
+      {
+        "name": "检查费",
+        "amount": 230.55
+      },
+      {
+        "name": "治疗费",
+        "amount": 58.77
+      },
+      {
+        "name": "手术费",
+        "amount": 254.58999999999995
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000087",
+    "invoice_id": "INV0000000087",
+    "timestamp": "2024-01-09T09:03:54",
+    "department": "骨科",
+    "charge_amount": 1074.54,
+    "refund_amount": 362.83,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 420.5
+      },
+      {
+        "name": "诊查费",
+        "amount": 87.63
+      },
+      {
+        "name": "检查费",
+        "amount": 257.97
+      },
+      {
+        "name": "化验费",
+        "amount": 19.39
+      },
+      {
+        "name": "材料费",
+        "amount": 289.04999999999995
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000088",
+    "invoice_id": "INV0000000088",
+    "timestamp": "2024-01-09T11:33:18",
+    "department": "骨科",
+    "charge_amount": 449.39,
+    "refund_amount": 213.85,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 151.58
+      },
+      {
+        "name": "诊查费",
+        "amount": 60.31
+      },
+      {
+        "name": "检查费",
+        "amount": 58.11
+      },
+      {
+        "name": "化验费",
+        "amount": 76.85
+      },
+      {
+        "name": "材料费",
+        "amount": 102.53999999999994
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000043",
+    "invoice_id": "INV0000000043",
+    "timestamp": "2024-01-05T10:50:48",
+    "department": "眼科",
+    "charge_amount": 82.56,
+    "refund_amount": 36.8,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 22.89
+      },
+      {
+        "name": "诊查费",
+        "amount": 12.92
+      },
+      {
+        "name": "检查费",
+        "amount": 18.39
+      },
+      {
+        "name": "治疗费",
+        "amount": 11.52
+      },
+      {
+        "name": "手术费",
+        "amount": 16.84
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000058",
+    "invoice_id": "INV0000000058",
+    "timestamp": "2024-01-06T11:32:30",
+    "department": "眼科",
+    "charge_amount": 1890.42,
+    "refund_amount": 892.0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 918.43
+      },
+      {
+        "name": "诊查费",
+        "amount": 432.97
+      },
+      {
+        "name": "检查费",
+        "amount": 250.41
+      },
+      {
+        "name": "治疗费",
+        "amount": 43.54
+      },
+      {
+        "name": "手术费",
+        "amount": 245.07000000000014
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000025",
+    "invoice_id": "INV0000000025",
+    "timestamp": "2024-01-03T15:11:16",
+    "department": "耳鼻喉科",
+    "charge_amount": 826.22,
+    "refund_amount": 319.49,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 21.41
+      },
+      {
+        "name": "诊查费",
+        "amount": 216.81
+      },
+      {
+        "name": "检查费",
+        "amount": 24.15
+      },
+      {
+        "name": "治疗费",
+        "amount": 178.27
+      },
+      {
+        "name": "药品费",
+        "amount": 385.58000000000004
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000089",
+    "invoice_id": "INV0000000089",
+    "timestamp": "2024-01-09T08:40:38",
+    "department": "皮肤科",
+    "charge_amount": 1491.92,
+    "refund_amount": 728.51,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 693.38
+      },
+      {
+        "name": "诊查费",
+        "amount": 210.95
+      },
+      {
+        "name": "检查费",
+        "amount": 56.39
+      },
+      {
+        "name": "治疗费",
+        "amount": 15.83
+      },
+      {
+        "name": "药品费",
+        "amount": 515.3700000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000097",
+    "invoice_id": "INV0000000097",
+    "timestamp": "2024-01-10T17:07:29",
+    "department": "儿科",
+    "charge_amount": 1272.98,
+    "refund_amount": 947.01,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 441.27
+      },
+      {
+        "name": "诊查费",
+        "amount": 372.55
+      },
+      {
+        "name": "检查费",
+        "amount": 157.8
+      },
+      {
+        "name": "化验费",
+        "amount": 93.89
+      },
+      {
+        "name": "药品费",
+        "amount": 207.47000000000003
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000096",
+    "invoice_id": "INV0000000096",
+    "timestamp": "2024-01-10T09:53:25",
+    "department": "骨科",
+    "charge_amount": 1801.49,
+    "refund_amount": 852.2,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 860.05
+      },
+      {
+        "name": "诊查费",
+        "amount": 332.52
+      },
+      {
+        "name": "检查费",
+        "amount": 16.41
+      },
+      {
+        "name": "化验费",
+        "amount": 222.88
+      },
+      {
+        "name": "材料费",
+        "amount": 369.6300000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000039",
+    "invoice_id": "INV0000000039",
+    "timestamp": "2024-01-04T13:24:11",
+    "department": "皮肤科",
+    "charge_amount": 1173.24,
+    "refund_amount": 923.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 105.8
+      },
+      {
+        "name": "诊查费",
+        "amount": 351.99
+      },
+      {
+        "name": "检查费",
+        "amount": 87.94
+      },
+      {
+        "name": "治疗费",
+        "amount": 33.16
+      },
+      {
+        "name": "药品费",
+        "amount": 594.35
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000032",
+    "invoice_id": "INV0000000032",
+    "timestamp": "2024-01-04T11:13:00",
+    "department": "内科",
+    "charge_amount": 1403.03,
+    "refund_amount": 964.78,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 539.71
+      },
+      {
+        "name": "诊查费",
+        "amount": 162.32
+      },
+      {
+        "name": "检查费",
+        "amount": 193.39
+      },
+      {
+        "name": "化验费",
+        "amount": 192.8
+      },
+      {
+        "name": "药品费",
+        "amount": 314.81
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000059",
+    "invoice_id": "INV0000000059",
+    "timestamp": "2024-01-06T09:21:30",
+    "department": "中医科",
+    "charge_amount": 1918.83,
+    "refund_amount": 1030.7,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 410.28
+      },
+      {
+        "name": "诊查费",
+        "amount": 485.96
+      },
+      {
+        "name": "检查费",
+        "amount": 140.16
+      },
+      {
+        "name": "中药费",
+        "amount": 239.13
+      },
+      {
+        "name": "针灸费",
+        "amount": 643.3
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000074",
+    "invoice_id": "INV0000000074",
+    "timestamp": "2024-01-08T13:57:12",
+    "department": "妇科",
+    "charge_amount": 1978.5,
+    "refund_amount": 1404.35,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 272.76
+      },
+      {
+        "name": "诊查费",
+        "amount": 573.47
+      },
+      {
+        "name": "检查费",
+        "amount": 57.84
+      },
+      {
+        "name": "化验费",
+        "amount": 251.94
+      },
+      {
+        "name": "治疗费",
+        "amount": 822.49
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000070",
+    "invoice_id": "INV0000000070",
+    "timestamp": "2024-01-07T14:01:19",
+    "department": "眼科",
+    "charge_amount": 1195.56,
+    "refund_amount": 739.79,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 115.68
+      },
+      {
+        "name": "诊查费",
+        "amount": 537.19
+      },
+      {
+        "name": "检查费",
+        "amount": 68.41
+      },
+      {
+        "name": "治疗费",
+        "amount": 184.45
+      },
+      {
+        "name": "手术费",
+        "amount": 289.82999999999987
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000119",
+    "invoice_id": "INV0000000148",
+    "timestamp": "2024-04-16T11:03:00",
+    "department": "口腔科",
+    "charge_amount": 537.28,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 231.2
+      },
+      {
+        "name": "诊查费",
+        "amount": 106.7
+      },
+      {
+        "name": "检查费",
+        "amount": 93.68
+      },
+      {
+        "name": "治疗费",
+        "amount": 12.81
+      },
+      {
+        "name": "材料费",
+        "amount": 92.88999999999999
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000118",
+    "invoice_id": "INV0000000146",
+    "timestamp": "2024-04-14T14:02:00",
+    "department": "眼科",
+    "charge_amount": 239.06,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 87.76
+      },
+      {
+        "name": "诊查费",
+        "amount": 65.65
+      },
+      {
+        "name": "检查费",
+        "amount": 28.65
+      },
+      {
+        "name": "治疗费",
+        "amount": 14.5
+      },
+      {
+        "name": "手术费",
+        "amount": 42.50000000000001
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000086",
+    "invoice_id": "INV0000000086",
+    "timestamp": "2024-01-09T16:11:21",
+    "department": "耳鼻喉科",
+    "charge_amount": 1825.08,
+    "refund_amount": 932.46,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 146.21
+      },
+      {
+        "name": "诊查费",
+        "amount": 49.17
+      },
+      {
+        "name": "检查费",
+        "amount": 263.09
+      },
+      {
+        "name": "治疗费",
+        "amount": 626.37
+      },
+      {
+        "name": "药品费",
+        "amount": 740.2399999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000140",
+    "invoice_id": "INV0000000175",
+    "timestamp": "2024-04-24T13:02:00",
+    "department": "眼科",
+    "charge_amount": 3799.19,
+    "refund_amount": 3278.21,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1712.89
+      },
+      {
+        "name": "诊查费",
+        "amount": 426.85
+      },
+      {
+        "name": "检查费",
+        "amount": 70.83
+      },
+      {
+        "name": "治疗费",
+        "amount": 569.07
+      },
+      {
+        "name": "手术费",
+        "amount": 1019.5500000000003
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000136",
+    "invoice_id": "INV0000000171",
+    "timestamp": "2024-04-20T09:49:00",
+    "department": "皮肤科",
+    "charge_amount": 2859.96,
+    "refund_amount": 2643.22,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 534.72
+      },
+      {
+        "name": "诊查费",
+        "amount": 458.18
+      },
+      {
+        "name": "检查费",
+        "amount": 771.2
+      },
+      {
+        "name": "治疗费",
+        "amount": 259.8
+      },
+      {
+        "name": "药品费",
+        "amount": 836.0599999999997
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000113",
+    "invoice_id": "INV0000000131",
+    "timestamp": "2024-04-22T13:00:00",
+    "department": "外科",
+    "charge_amount": 371.36,
+    "refund_amount": 280.08,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 41.65
+      },
+      {
+        "name": "手术费",
+        "amount": 159.82
+      },
+      {
+        "name": "检查费",
+        "amount": 82.21
+      },
+      {
+        "name": "化验费",
+        "amount": 28.55
+      },
+      {
+        "name": "材料费",
+        "amount": 59.13000000000005
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000067",
+    "invoice_id": "INV0000000067",
+    "timestamp": "2024-01-07T10:07:11",
+    "department": "骨科",
+    "charge_amount": 362.19,
+    "refund_amount": 168.76,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 69.0
+      },
+      {
+        "name": "诊查费",
+        "amount": 54.64
+      },
+      {
+        "name": "检查费",
+        "amount": 109.79
+      },
+      {
+        "name": "化验费",
+        "amount": 62.41
+      },
+      {
+        "name": "材料费",
+        "amount": 66.35
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000033",
+    "invoice_id": "INV0000000033",
+    "timestamp": "2024-01-04T12:21:12",
+    "department": "妇科",
+    "charge_amount": 1771.13,
+    "refund_amount": 1343.28,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 164.66
+      },
+      {
+        "name": "诊查费",
+        "amount": 515.64
+      },
+      {
+        "name": "检查费",
+        "amount": 196.96
+      },
+      {
+        "name": "化验费",
+        "amount": 38.68
+      },
+      {
+        "name": "治疗费",
+        "amount": 855.1899999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000109",
+    "invoice_id": "INV0000000118",
+    "timestamp": "2024-05-06T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 271.33,
+    "refund_amount": 271.33,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 71.74
+      },
+      {
+        "name": "诊查费",
+        "amount": 73.52
+      },
+      {
+        "name": "检查费",
+        "amount": 17.41
+      },
+      {
+        "name": "治疗费",
+        "amount": 27.37
+      },
+      {
+        "name": "药品费",
+        "amount": 81.28999999999998
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000062",
+    "invoice_id": "INV0000000062",
+    "timestamp": "2024-01-07T15:59:06",
+    "department": "耳鼻喉科",
+    "charge_amount": 730.89,
+    "refund_amount": 440.43,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 70.8
+      },
+      {
+        "name": "诊查费",
+        "amount": 214.83
+      },
+      {
+        "name": "检查费",
+        "amount": 50.17
+      },
+      {
+        "name": "治疗费",
+        "amount": 158.27
+      },
+      {
+        "name": "药品费",
+        "amount": 236.81999999999996
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000111",
+    "invoice_id": "INV0000000124",
+    "timestamp": "2024-04-13T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 316.75,
+    "refund_amount": 226.2,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 46.88
+      },
+      {
+        "name": "诊查费",
+        "amount": 102.51
+      },
+      {
+        "name": "检查费",
+        "amount": 22.24
+      },
+      {
+        "name": "治疗费",
+        "amount": 42.29
+      },
+      {
+        "name": "药品费",
+        "amount": 102.83000000000001
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000144",
+    "invoice_id": "INV0000000179",
+    "timestamp": "2024-04-28T13:06:00",
+    "department": "外科",
+    "charge_amount": 5518.96,
+    "refund_amount": 5414.44,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 2060.91
+      },
+      {
+        "name": "手术费",
+        "amount": 1443.34
+      },
+      {
+        "name": "检查费",
+        "amount": 222.62
+      },
+      {
+        "name": "化验费",
+        "amount": 678.09
+      },
+      {
+        "name": "材料费",
+        "amount": 1114.0
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000006",
+    "invoice_id": "INV0000000006",
+    "timestamp": "2024-01-01T09:19:47",
+    "department": "皮肤科",
+    "charge_amount": 1514.88,
+    "refund_amount": 1175.88,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 715.24
+      },
+      {
+        "name": "诊查费",
+        "amount": 289.66
+      },
+      {
+        "name": "检查费",
+        "amount": 214.53
+      },
+      {
+        "name": "治疗费",
+        "amount": 103.39
+      },
+      {
+        "name": "药品费",
+        "amount": 192.06000000000006
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000104",
+    "invoice_id": "INV0000000108",
+    "timestamp": "2024-04-21T10:00:00",
+    "department": "儿科",
+    "charge_amount": 679.33,
+    "refund_amount": 679.33,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 319.17
+      },
+      {
+        "name": "诊查费",
+        "amount": 88.37
+      },
+      {
+        "name": "检查费",
+        "amount": 123.5
+      },
+      {
+        "name": "化验费",
+        "amount": 71.41
+      },
+      {
+        "name": "药品费",
+        "amount": 76.88000000000002
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000049",
+    "invoice_id": "INV0000000049",
+    "timestamp": "2024-01-05T11:48:20",
+    "department": "皮肤科",
+    "charge_amount": 1170.95,
+    "refund_amount": 836.88,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 162.41
+      },
+      {
+        "name": "诊查费",
+        "amount": 158.3
+      },
+      {
+        "name": "检查费",
+        "amount": 272.41
+      },
+      {
+        "name": "治疗费",
+        "amount": 26.28
+      },
+      {
+        "name": "药品费",
+        "amount": 551.55
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000078",
+    "invoice_id": "INV0000000078",
+    "timestamp": "2024-01-08T09:23:23",
+    "department": "妇科",
+    "charge_amount": 152.75,
+    "refund_amount": 92.06,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 30.6
+      },
+      {
+        "name": "诊查费",
+        "amount": 15.23
+      },
+      {
+        "name": "检查费",
+        "amount": 44.69
+      },
+      {
+        "name": "化验费",
+        "amount": 16.24
+      },
+      {
+        "name": "治疗费",
+        "amount": 45.99000000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000115",
+    "invoice_id": "INV0000000139",
+    "timestamp": "2024-05-06T16:00:00",
+    "department": "儿科",
+    "charge_amount": 144.83,
+    "refund_amount": 105.69,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 60.69
+      },
+      {
+        "name": "诊查费",
+        "amount": 30.43
+      },
+      {
+        "name": "检查费",
+        "amount": 16.39
+      },
+      {
+        "name": "化验费",
+        "amount": 11.8
+      },
+      {
+        "name": "药品费",
+        "amount": 25.520000000000014
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000005",
+    "invoice_id": "INV0000000005",
+    "timestamp": "2024-01-01T17:47:39",
+    "department": "眼科",
+    "charge_amount": 1329.48,
+    "refund_amount": 487.69,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 288.25
+      },
+      {
+        "name": "诊查费",
+        "amount": 306.31
+      },
+      {
+        "name": "检查费",
+        "amount": 225.3
+      },
+      {
+        "name": "治疗费",
+        "amount": 247.48
+      },
+      {
+        "name": "手术费",
+        "amount": 262.1400000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000020",
+    "invoice_id": "INV0000000020",
+    "timestamp": "2024-01-02T17:02:41",
+    "department": "皮肤科",
+    "charge_amount": 302.72,
+    "refund_amount": 217.81,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 128.32
+      },
+      {
+        "name": "诊查费",
+        "amount": 40.4
+      },
+      {
+        "name": "检查费",
+        "amount": 61.98
+      },
+      {
+        "name": "治疗费",
+        "amount": 22.31
+      },
+      {
+        "name": "药品费",
+        "amount": 49.710000000000036
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000046",
+    "invoice_id": "INV0000000046",
+    "timestamp": "2024-01-05T09:01:10",
+    "department": "皮肤科",
+    "charge_amount": 1208.39,
+    "refund_amount": 893.41,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 36.98
+      },
+      {
+        "name": "诊查费",
+        "amount": 378.39
+      },
+      {
+        "name": "检查费",
+        "amount": 266.61
+      },
+      {
+        "name": "治疗费",
+        "amount": 248.4
+      },
+      {
+        "name": "药品费",
+        "amount": 278.0100000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000116",
+    "invoice_id": "INV0000000142",
+    "timestamp": "2024-04-10T11:04:00",
+    "department": "外科",
+    "charge_amount": 605.84,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 299.41
+      },
+      {
+        "name": "手术费",
+        "amount": 134.02
+      },
+      {
+        "name": "检查费",
+        "amount": 17.08
+      },
+      {
+        "name": "化验费",
+        "amount": 33.92
+      },
+      {
+        "name": "材料费",
+        "amount": 121.40999999999998
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000092",
+    "invoice_id": "INV0000000092",
+    "timestamp": "2024-01-10T15:30:20",
+    "department": "皮肤科",
+    "charge_amount": 983.29,
+    "refund_amount": 330.59,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 372.23
+      },
+      {
+        "name": "诊查费",
+        "amount": 133.41
+      },
+      {
+        "name": "检查费",
+        "amount": 139.93
+      },
+      {
+        "name": "治疗费",
+        "amount": 81.92
+      },
+      {
+        "name": "药品费",
+        "amount": 255.79999999999995
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000141",
+    "invoice_id": "INV0000000176",
+    "timestamp": "2024-04-25T13:04:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 3989.12,
+    "refund_amount": 3290.01,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1744.78
+      },
+      {
+        "name": "诊查费",
+        "amount": 171.86
+      },
+      {
+        "name": "检查费",
+        "amount": 601.34
+      },
+      {
+        "name": "治疗费",
+        "amount": 484.97
+      },
+      {
+        "name": "药品费",
+        "amount": 986.1699999999998
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000103",
+    "invoice_id": "INV0000000105",
+    "timestamp": "2024-04-16T13:00:00",
+    "department": "中医科",
+    "charge_amount": 948.77,
+    "refund_amount": 948.77,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 15.22
+      },
+      {
+        "name": "诊查费",
+        "amount": 202.69
+      },
+      {
+        "name": "检查费",
+        "amount": 275.01
+      },
+      {
+        "name": "中药费",
+        "amount": 41.79
+      },
+      {
+        "name": "针灸费",
+        "amount": 414.0599999999999
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000061",
+    "invoice_id": "INV0000000061",
+    "timestamp": "2024-01-07T11:32:06",
+    "department": "口腔科",
+    "charge_amount": 1055.49,
+    "refund_amount": 832.44,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 468.84
+      },
+      {
+        "name": "诊查费",
+        "amount": 90.19
+      },
+      {
+        "name": "检查费",
+        "amount": 232.88
+      },
+      {
+        "name": "治疗费",
+        "amount": 44.89
+      },
+      {
+        "name": "材料费",
+        "amount": 218.6900000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000112",
+    "invoice_id": "INV0000000128",
+    "timestamp": "2024-04-15T14:00:00",
+    "department": "内科",
+    "charge_amount": 140.34,
+    "refund_amount": 116.88,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 34.64
+      },
+      {
+        "name": "诊查费",
+        "amount": 37.31
+      },
+      {
+        "name": "检查费",
+        "amount": 30.99
+      },
+      {
+        "name": "化验费",
+        "amount": 12.41
+      },
+      {
+        "name": "药品费",
+        "amount": 24.990000000000006
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000042",
+    "invoice_id": "INV0000000042",
+    "timestamp": "2024-01-05T10:30:54",
+    "department": "中医科",
+    "charge_amount": 1148.94,
+    "refund_amount": 892.39,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 524.39
+      },
+      {
+        "name": "诊查费",
+        "amount": 155.03
+      },
+      {
+        "name": "检查费",
+        "amount": 17.0
+      },
+      {
+        "name": "中药费",
+        "amount": 37.1
+      },
+      {
+        "name": "针灸费",
+        "amount": 415.4200000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000130",
+    "invoice_id": "INV0000000165",
+    "timestamp": "2024-04-14T10:19:00",
+    "department": "外科",
+    "charge_amount": 2245.43,
+    "refund_amount": 2160.14,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 468.68
+      },
+      {
+        "name": "手术费",
+        "amount": 851.81
+      },
+      {
+        "name": "检查费",
+        "amount": 338.24
+      },
+      {
+        "name": "化验费",
+        "amount": 53.03
+      },
+      {
+        "name": "材料费",
+        "amount": 533.6699999999998
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000100",
+    "invoice_id": "INV0000000100",
+    "timestamp": "2024-01-10T08:13:15",
+    "department": "中医科",
+    "charge_amount": 939.61,
+    "refund_amount": 341.37,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 309.28
+      },
+      {
+        "name": "诊查费",
+        "amount": 287.45
+      },
+      {
+        "name": "检查费",
+        "amount": 32.85
+      },
+      {
+        "name": "中药费",
+        "amount": 119.21
+      },
+      {
+        "name": "针灸费",
+        "amount": 190.82000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000034",
+    "invoice_id": "INV0000000034",
+    "timestamp": "2024-01-04T10:08:49",
+    "department": "眼科",
+    "charge_amount": 137.66,
+    "refund_amount": 66.01,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 10.87
+      },
+      {
+        "name": "诊查费",
+        "amount": 34.81
+      },
+      {
+        "name": "检查费",
+        "amount": 27.46
+      },
+      {
+        "name": "治疗费",
+        "amount": 30.8
+      },
+      {
+        "name": "手术费",
+        "amount": 33.719999999999985
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000114",
+    "invoice_id": "INV0000000135",
+    "timestamp": "2024-04-27T11:00:00",
+    "department": "皮肤科",
+    "charge_amount": 252.39,
+    "refund_amount": 183.12,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 44.33
+      },
+      {
+        "name": "诊查费",
+        "amount": 79.1
+      },
+      {
+        "name": "检查费",
+        "amount": 59.56
+      },
+      {
+        "name": "治疗费",
+        "amount": 19.02
+      },
+      {
+        "name": "药品费",
+        "amount": 50.38000000000001
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000117",
+    "invoice_id": "INV0000000144",
+    "timestamp": "2024-04-12T14:02:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 586.86,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 220.2
+      },
+      {
+        "name": "诊查费",
+        "amount": 63.79
+      },
+      {
+        "name": "检查费",
+        "amount": 31.98
+      },
+      {
+        "name": "治疗费",
+        "amount": 128.68
+      },
+      {
+        "name": "药品费",
+        "amount": 142.20999999999998
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000101",
+    "invoice_id": "INV0000000102",
+    "timestamp": "2024-04-13T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 613.07,
+    "refund_amount": 613.07,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 183.52
+      },
+      {
+        "name": "诊查费",
+        "amount": 127.33
+      },
+      {
+        "name": "检查费",
+        "amount": 78.31
+      },
+      {
+        "name": "治疗费",
+        "amount": 56.34
+      },
+      {
+        "name": "药品费",
+        "amount": 167.57000000000008
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000104",
+    "invoice_id": "INV0000000107",
+    "timestamp": "2024-04-19T10:00:00",
+    "department": "儿科",
+    "charge_amount": 679.33,
+    "refund_amount": 679.33,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 69.66
+      },
+      {
+        "name": "诊查费",
+        "amount": 163.61
+      },
+      {
+        "name": "检查费",
+        "amount": 12.81
+      },
+      {
+        "name": "化验费",
+        "amount": 44.49
+      },
+      {
+        "name": "药品费",
+        "amount": 388.76000000000005
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000142",
+    "invoice_id": "INV0000000177",
+    "timestamp": "2024-04-26T09:12:00",
+    "department": "儿科",
+    "charge_amount": 2855.22,
+    "refund_amount": 2496.0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 137.71
+      },
+      {
+        "name": "诊查费",
+        "amount": 290.84
+      },
+      {
+        "name": "检查费",
+        "amount": 764.05
+      },
+      {
+        "name": "化验费",
+        "amount": 499.23
+      },
+      {
+        "name": "药品费",
+        "amount": 1163.3899999999996
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000099",
+    "invoice_id": "INV0000000099",
+    "timestamp": "2024-01-10T10:00:30",
+    "department": "妇科",
+    "charge_amount": 1064.67,
+    "refund_amount": 323.2,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 102.11
+      },
+      {
+        "name": "诊查费",
+        "amount": 23.07
+      },
+      {
+        "name": "检查费",
+        "amount": 202.23
+      },
+      {
+        "name": "化验费",
+        "amount": 294.94
+      },
+      {
+        "name": "治疗费",
+        "amount": 442.32
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000026",
+    "invoice_id": "INV0000000026",
+    "timestamp": "2024-01-03T10:38:45",
+    "department": "骨科",
+    "charge_amount": 682.87,
+    "refund_amount": 359.11,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 152.16
+      },
+      {
+        "name": "诊查费",
+        "amount": 85.92
+      },
+      {
+        "name": "检查费",
+        "amount": 102.57
+      },
+      {
+        "name": "化验费",
+        "amount": 128.01
+      },
+      {
+        "name": "材料费",
+        "amount": 214.21000000000004
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000135",
+    "invoice_id": "INV0000000170",
+    "timestamp": "2024-04-19T13:04:00",
+    "department": "外科",
+    "charge_amount": 5334.98,
+    "refund_amount": 4443.92,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 2261.26
+      },
+      {
+        "name": "手术费",
+        "amount": 153.81
+      },
+      {
+        "name": "检查费",
+        "amount": 280.18
+      },
+      {
+        "name": "化验费",
+        "amount": 540.04
+      },
+      {
+        "name": "材料费",
+        "amount": 2099.6899999999996
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000075",
+    "invoice_id": "INV0000000075",
+    "timestamp": "2024-01-08T16:25:07",
+    "department": "外科",
+    "charge_amount": 1963.93,
+    "refund_amount": 801.2,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 549.48
+      },
+      {
+        "name": "手术费",
+        "amount": 342.63
+      },
+      {
+        "name": "检查费",
+        "amount": 409.18
+      },
+      {
+        "name": "化验费",
+        "amount": 235.78
+      },
+      {
+        "name": "材料费",
+        "amount": 426.8600000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000018",
+    "invoice_id": "INV0000000018",
+    "timestamp": "2024-01-02T11:34:08",
+    "department": "耳鼻喉科",
+    "charge_amount": 70.86,
+    "refund_amount": 28.83,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 29.29
+      },
+      {
+        "name": "诊查费",
+        "amount": 15.37
+      },
+      {
+        "name": "检查费",
+        "amount": 12.71
+      },
+      {
+        "name": "治疗费",
+        "amount": 7.35
+      },
+      {
+        "name": "药品费",
+        "amount": 6.140000000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000083",
+    "invoice_id": "INV0000000083",
+    "timestamp": "2024-01-09T12:13:02",
+    "department": "中医科",
+    "charge_amount": 1008.91,
+    "refund_amount": 550.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 69.16
+      },
+      {
+        "name": "诊查费",
+        "amount": 262.31
+      },
+      {
+        "name": "检查费",
+        "amount": 259.07
+      },
+      {
+        "name": "中药费",
+        "amount": 195.71
+      },
+      {
+        "name": "针灸费",
+        "amount": 222.66000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000022",
+    "invoice_id": "INV0000000022",
+    "timestamp": "2024-01-03T17:46:13",
+    "department": "耳鼻喉科",
+    "charge_amount": 480.9,
+    "refund_amount": 181.92,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 176.82
+      },
+      {
+        "name": "诊查费",
+        "amount": 151.84
+      },
+      {
+        "name": "检查费",
+        "amount": 65.19
+      },
+      {
+        "name": "治疗费",
+        "amount": 37.03
+      },
+      {
+        "name": "药品费",
+        "amount": 50.01999999999998
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000071",
+    "invoice_id": "INV0000000071",
+    "timestamp": "2024-01-08T09:02:33",
+    "department": "外科",
+    "charge_amount": 1271.79,
+    "refund_amount": 1005.86,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 28.03
+      },
+      {
+        "name": "手术费",
+        "amount": 61.08
+      },
+      {
+        "name": "检查费",
+        "amount": 424.63
+      },
+      {
+        "name": "化验费",
+        "amount": 243.41
+      },
+      {
+        "name": "材料费",
+        "amount": 514.6400000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000031",
+    "invoice_id": "INV0000000031",
+    "timestamp": "2024-01-04T14:13:11",
+    "department": "外科",
+    "charge_amount": 1679.48,
+    "refund_amount": 571.34,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 740.73
+      },
+      {
+        "name": "手术费",
+        "amount": 172.33
+      },
+      {
+        "name": "检查费",
+        "amount": 306.57
+      },
+      {
+        "name": "化验费",
+        "amount": 178.42
+      },
+      {
+        "name": "材料费",
+        "amount": 281.42999999999995
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000027",
+    "invoice_id": "INV0000000027",
+    "timestamp": "2024-01-03T11:29:40",
+    "department": "骨科",
+    "charge_amount": 1043.43,
+    "refund_amount": 640.75,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 515.27
+      },
+      {
+        "name": "诊查费",
+        "amount": 258.01
+      },
+      {
+        "name": "检查费",
+        "amount": 56.72
+      },
+      {
+        "name": "化验费",
+        "amount": 27.46
+      },
+      {
+        "name": "材料费",
+        "amount": 185.97000000000008
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000113",
+    "invoice_id": "INV0000000132",
+    "timestamp": "2024-04-29T14:00:00",
+    "department": "内科",
+    "charge_amount": 158.83,
+    "refund_amount": 101.78,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 63.65
+      },
+      {
+        "name": "诊查费",
+        "amount": 32.21
+      },
+      {
+        "name": "检查费",
+        "amount": 26.18
+      },
+      {
+        "name": "化验费",
+        "amount": 17.85
+      },
+      {
+        "name": "药品费",
+        "amount": 18.940000000000005
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000009",
+    "invoice_id": "INV0000000009",
+    "timestamp": "2024-01-01T17:01:49",
+    "department": "外科",
+    "charge_amount": 1200.44,
+    "refund_amount": 944.02,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 109.11
+      },
+      {
+        "name": "手术费",
+        "amount": 273.96
+      },
+      {
+        "name": "检查费",
+        "amount": 105.16
+      },
+      {
+        "name": "化验费",
+        "amount": 346.28
+      },
+      {
+        "name": "材料费",
+        "amount": 365.9300000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000065",
+    "invoice_id": "INV0000000065",
+    "timestamp": "2024-01-07T17:39:20",
+    "department": "内科",
+    "charge_amount": 526.64,
+    "refund_amount": 313.07,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 141.61
+      },
+      {
+        "name": "诊查费",
+        "amount": 50.49
+      },
+      {
+        "name": "检查费",
+        "amount": 163.27
+      },
+      {
+        "name": "化验费",
+        "amount": 23.61
+      },
+      {
+        "name": "药品费",
+        "amount": 147.65999999999997
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000064",
+    "invoice_id": "INV0000000064",
+    "timestamp": "2024-01-07T17:08:26",
+    "department": "眼科",
+    "charge_amount": 1061.98,
+    "refund_amount": 515.63,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 87.29
+      },
+      {
+        "name": "诊查费",
+        "amount": 396.5
+      },
+      {
+        "name": "检查费",
+        "amount": 97.2
+      },
+      {
+        "name": "治疗费",
+        "amount": 32.46
+      },
+      {
+        "name": "手术费",
+        "amount": 448.5300000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000040",
+    "invoice_id": "INV0000000040",
+    "timestamp": "2024-01-04T13:37:21",
+    "department": "皮肤科",
+    "charge_amount": 1286.55,
+    "refund_amount": 386.15,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 216.31
+      },
+      {
+        "name": "诊查费",
+        "amount": 42.28
+      },
+      {
+        "name": "检查费",
+        "amount": 212.65
+      },
+      {
+        "name": "治疗费",
+        "amount": 293.04
+      },
+      {
+        "name": "药品费",
+        "amount": 522.27
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000122",
+    "invoice_id": "INV0000000154",
+    "timestamp": "2024-04-22T11:02:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 773.93,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 155.13
+      },
+      {
+        "name": "诊查费",
+        "amount": 69.8
+      },
+      {
+        "name": "检查费",
+        "amount": 152.01
+      },
+      {
+        "name": "治疗费",
+        "amount": 28.63
+      },
+      {
+        "name": "药品费",
+        "amount": 368.36
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000111",
+    "invoice_id": "INV0000000123",
+    "timestamp": "2024-04-14T13:00:00",
+    "department": "外科",
+    "charge_amount": 707.14,
+    "refund_amount": 472.48,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 279.18
+      },
+      {
+        "name": "手术费",
+        "amount": 146.04
+      },
+      {
+        "name": "检查费",
+        "amount": 19.3
+      },
+      {
+        "name": "化验费",
+        "amount": 116.62
+      },
+      {
+        "name": "材料费",
+        "amount": 145.99999999999994
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000124",
+    "invoice_id": "INV0000000157",
+    "timestamp": "2024-04-26T11:00:00",
+    "department": "内科",
+    "charge_amount": 354.56,
+    "refund_amount": 354.56,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 56.02
+      },
+      {
+        "name": "诊查费",
+        "amount": 29.48
+      },
+      {
+        "name": "检查费",
+        "amount": 114.62
+      },
+      {
+        "name": "化验费",
+        "amount": 39.34
+      },
+      {
+        "name": "药品费",
+        "amount": 115.1
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000138",
+    "invoice_id": "INV0000000173",
+    "timestamp": "2024-04-22T15:28:00",
+    "department": "内科",
+    "charge_amount": 5776.77,
+    "refund_amount": 4789.16,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 2239.82
+      },
+      {
+        "name": "诊查费",
+        "amount": 944.45
+      },
+      {
+        "name": "检查费",
+        "amount": 74.67
+      },
+      {
+        "name": "化验费",
+        "amount": 839.55
+      },
+      {
+        "name": "药品费",
+        "amount": 1678.28
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000143",
+    "invoice_id": "INV0000000178",
+    "timestamp": "2024-04-27T15:38:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 4494.37,
+    "refund_amount": 3674.38,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 474.72
+      },
+      {
+        "name": "诊查费",
+        "amount": 1926.17
+      },
+      {
+        "name": "检查费",
+        "amount": 617.42
+      },
+      {
+        "name": "治疗费",
+        "amount": 507.56
+      },
+      {
+        "name": "药品费",
+        "amount": 968.4999999999995
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000131",
+    "invoice_id": "INV0000000166",
+    "timestamp": "2024-04-15T16:53:00",
+    "department": "眼科",
+    "charge_amount": 3911.73,
+    "refund_amount": 3660.9,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1090.33
+      },
+      {
+        "name": "诊查费",
+        "amount": 123.19
+      },
+      {
+        "name": "检查费",
+        "amount": 913.53
+      },
+      {
+        "name": "治疗费",
+        "amount": 216.92
+      },
+      {
+        "name": "手术费",
+        "amount": 1567.76
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000114",
+    "invoice_id": "INV0000000136",
+    "timestamp": "2024-05-01T12:00:00",
+    "department": "妇科",
+    "charge_amount": 289.58,
+    "refund_amount": 204.14,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 23.85
+      },
+      {
+        "name": "诊查费",
+        "amount": 63.89
+      },
+      {
+        "name": "检查费",
+        "amount": 52.88
+      },
+      {
+        "name": "化验费",
+        "amount": 68.86
+      },
+      {
+        "name": "治疗费",
+        "amount": 80.09999999999998
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000106",
+    "invoice_id": "INV0000000112",
+    "timestamp": "2024-04-27T13:00:00",
+    "department": "内科",
+    "charge_amount": 484.73,
+    "refund_amount": 484.73,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 198.69
+      },
+      {
+        "name": "诊查费",
+        "amount": 36.51
+      },
+      {
+        "name": "检查费",
+        "amount": 105.87
+      },
+      {
+        "name": "化验费",
+        "amount": 10.43
+      },
+      {
+        "name": "药品费",
+        "amount": 133.23000000000002
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000028",
+    "invoice_id": "INV0000000028",
+    "timestamp": "2024-01-03T13:21:56",
+    "department": "皮肤科",
+    "charge_amount": 1283.64,
+    "refund_amount": 807.59,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 511.95
+      },
+      {
+        "name": "诊查费",
+        "amount": 376.29
+      },
+      {
+        "name": "检查费",
+        "amount": 156.14
+      },
+      {
+        "name": "治疗费",
+        "amount": 80.81
+      },
+      {
+        "name": "药品费",
+        "amount": 158.45000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000111",
+    "invoice_id": "INV0000000122",
+    "timestamp": "2024-04-10T12:00:00",
+    "department": "妇科",
+    "charge_amount": 152.41,
+    "refund_amount": 85.73,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 47.16
+      },
+      {
+        "name": "诊查费",
+        "amount": 49.9
+      },
+      {
+        "name": "检查费",
+        "amount": 27.5
+      },
+      {
+        "name": "化验费",
+        "amount": 12.02
+      },
+      {
+        "name": "治疗费",
+        "amount": 15.830000000000002
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000055",
+    "invoice_id": "INV0000000055",
+    "timestamp": "2024-01-06T11:03:34",
+    "department": "眼科",
+    "charge_amount": 303.97,
+    "refund_amount": 156.61,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 141.2
+      },
+      {
+        "name": "诊查费",
+        "amount": 36.52
+      },
+      {
+        "name": "检查费",
+        "amount": 36.04
+      },
+      {
+        "name": "治疗费",
+        "amount": 38.97
+      },
+      {
+        "name": "手术费",
+        "amount": 51.24000000000004
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000013",
+    "invoice_id": "INV0000000013",
+    "timestamp": "2024-01-02T11:16:31",
+    "department": "内科",
+    "charge_amount": 916.98,
+    "refund_amount": 317.75,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 150.2
+      },
+      {
+        "name": "诊查费",
+        "amount": 82.89
+      },
+      {
+        "name": "检查费",
+        "amount": 251.11
+      },
+      {
+        "name": "化验费",
+        "amount": 119.54
+      },
+      {
+        "name": "药品费",
+        "amount": 313.23999999999995
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000004",
+    "invoice_id": "INV0000000004",
+    "timestamp": "2024-01-01T15:23:17",
+    "department": "儿科",
+    "charge_amount": 1933.57,
+    "refund_amount": 1126.94,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 853.8
+      },
+      {
+        "name": "诊查费",
+        "amount": 31.42
+      },
+      {
+        "name": "检查费",
+        "amount": 337.11
+      },
+      {
+        "name": "化验费",
+        "amount": 90.42
+      },
+      {
+        "name": "药品费",
+        "amount": 620.8199999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000079",
+    "invoice_id": "INV0000000079",
+    "timestamp": "2024-01-08T10:51:30",
+    "department": "眼科",
+    "charge_amount": 970.89,
+    "refund_amount": 710.65,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 232.31
+      },
+      {
+        "name": "诊查费",
+        "amount": 172.62
+      },
+      {
+        "name": "检查费",
+        "amount": 252.45
+      },
+      {
+        "name": "治疗费",
+        "amount": 79.79
+      },
+      {
+        "name": "手术费",
+        "amount": 233.7199999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000063",
+    "invoice_id": "INV0000000063",
+    "timestamp": "2024-01-07T12:58:50",
+    "department": "耳鼻喉科",
+    "charge_amount": 1557.35,
+    "refund_amount": 1048.81,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 325.96
+      },
+      {
+        "name": "诊查费",
+        "amount": 254.87
+      },
+      {
+        "name": "检查费",
+        "amount": 198.45
+      },
+      {
+        "name": "治疗费",
+        "amount": 364.58
+      },
+      {
+        "name": "药品费",
+        "amount": 413.48999999999995
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000073",
+    "invoice_id": "INV0000000073",
+    "timestamp": "2024-01-08T13:14:44",
+    "department": "口腔科",
+    "charge_amount": 652.22,
+    "refund_amount": 246.55,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 59.43
+      },
+      {
+        "name": "诊查费",
+        "amount": 289.0
+      },
+      {
+        "name": "检查费",
+        "amount": 11.07
+      },
+      {
+        "name": "治疗费",
+        "amount": 112.13
+      },
+      {
+        "name": "材料费",
+        "amount": 180.5900000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000103",
+    "invoice_id": "INV0000000106",
+    "timestamp": "2024-04-19T13:00:00",
+    "department": "中医科",
+    "charge_amount": 948.77,
+    "refund_amount": 948.77,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 235.31
+      },
+      {
+        "name": "诊查费",
+        "amount": 72.61
+      },
+      {
+        "name": "检查费",
+        "amount": 89.9
+      },
+      {
+        "name": "中药费",
+        "amount": 49.94
+      },
+      {
+        "name": "针灸费",
+        "amount": 501.01000000000005
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000128",
+    "invoice_id": "INV0000000163",
+    "timestamp": "2024-04-12T11:15:00",
+    "department": "内科",
+    "charge_amount": 3646.47,
+    "refund_amount": 3044.07,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 895.45
+      },
+      {
+        "name": "诊查费",
+        "amount": 1355.53
+      },
+      {
+        "name": "检查费",
+        "amount": 382.79
+      },
+      {
+        "name": "化验费",
+        "amount": 308.12
+      },
+      {
+        "name": "药品费",
+        "amount": 704.5799999999996
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000134",
+    "invoice_id": "INV0000000169",
+    "timestamp": "2024-04-18T11:54:00",
+    "department": "儿科",
+    "charge_amount": 3579.53,
+    "refund_amount": 3287.04,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 813.25
+      },
+      {
+        "name": "诊查费",
+        "amount": 897.8
+      },
+      {
+        "name": "检查费",
+        "amount": 873.81
+      },
+      {
+        "name": "化验费",
+        "amount": 221.45
+      },
+      {
+        "name": "药品费",
+        "amount": 773.2200000000003
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000037",
+    "invoice_id": "INV0000000037",
+    "timestamp": "2024-01-04T15:47:40",
+    "department": "内科",
+    "charge_amount": 1945.64,
+    "refund_amount": 1320.3,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 189.52
+      },
+      {
+        "name": "诊查费",
+        "amount": 598.98
+      },
+      {
+        "name": "检查费",
+        "amount": 131.61
+      },
+      {
+        "name": "化验费",
+        "amount": 167.68
+      },
+      {
+        "name": "药品费",
+        "amount": 857.8500000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000137",
+    "invoice_id": "INV0000000172",
+    "timestamp": "2024-04-21T12:20:00",
+    "department": "眼科",
+    "charge_amount": 5061.87,
+    "refund_amount": 4528.13,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 1184.8
+      },
+      {
+        "name": "诊查费",
+        "amount": 56.81
+      },
+      {
+        "name": "检查费",
+        "amount": 275.43
+      },
+      {
+        "name": "治疗费",
+        "amount": 1425.32
+      },
+      {
+        "name": "手术费",
+        "amount": 2119.51
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000077",
+    "invoice_id": "INV0000000077",
+    "timestamp": "2024-01-08T08:00:53",
+    "department": "皮肤科",
+    "charge_amount": 1779.8,
+    "refund_amount": 683.78,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 555.43
+      },
+      {
+        "name": "诊查费",
+        "amount": 282.17
+      },
+      {
+        "name": "检查费",
+        "amount": 405.94
+      },
+      {
+        "name": "治疗费",
+        "amount": 50.06
+      },
+      {
+        "name": "药品费",
+        "amount": 486.19999999999976
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000084",
+    "invoice_id": "INV0000000084",
+    "timestamp": "2024-01-09T09:43:04",
+    "department": "外科",
+    "charge_amount": 979.1,
+    "refund_amount": 579.5,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 237.7
+      },
+      {
+        "name": "手术费",
+        "amount": 322.64
+      },
+      {
+        "name": "检查费",
+        "amount": 10.18
+      },
+      {
+        "name": "化验费",
+        "amount": 19.6
+      },
+      {
+        "name": "材料费",
+        "amount": 388.9800000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000108",
+    "invoice_id": "INV0000000115",
+    "timestamp": "2024-05-01T15:00:00",
+    "department": "皮肤科",
+    "charge_amount": 316.06,
+    "refund_amount": 316.06,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 150.29
+      },
+      {
+        "name": "诊查费",
+        "amount": 74.16
+      },
+      {
+        "name": "检查费",
+        "amount": 34.78
+      },
+      {
+        "name": "治疗费",
+        "amount": 22.5
+      },
+      {
+        "name": "药品费",
+        "amount": 34.33000000000001
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000080",
+    "invoice_id": "INV0000000080",
+    "timestamp": "2024-01-08T15:31:28",
+    "department": "妇科",
+    "charge_amount": 247.83,
+    "refund_amount": 75.53,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 66.82
+      },
+      {
+        "name": "诊查费",
+        "amount": 89.77
+      },
+      {
+        "name": "检查费",
+        "amount": 11.93
+      },
+      {
+        "name": "化验费",
+        "amount": 24.42
+      },
+      {
+        "name": "治疗费",
+        "amount": 54.89000000000003
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000047",
+    "invoice_id": "INV0000000047",
+    "timestamp": "2024-01-05T10:54:33",
+    "department": "妇科",
+    "charge_amount": 1363.21,
+    "refund_amount": 489.48,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 381.89
+      },
+      {
+        "name": "诊查费",
+        "amount": 107.68
+      },
+      {
+        "name": "检查费",
+        "amount": 203.79
+      },
+      {
+        "name": "化验费",
+        "amount": 66.38
+      },
+      {
+        "name": "治疗费",
+        "amount": 603.4700000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000105",
+    "invoice_id": "INV0000000110",
+    "timestamp": "2024-04-24T16:00:00",
+    "department": "皮肤科",
+    "charge_amount": 860.79,
+    "refund_amount": 860.79,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 315.76
+      },
+      {
+        "name": "诊查费",
+        "amount": 116.61
+      },
+      {
+        "name": "检查费",
+        "amount": 20.62
+      },
+      {
+        "name": "治疗费",
+        "amount": 113.9
+      },
+      {
+        "name": "药品费",
+        "amount": 293.9
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000115",
+    "invoice_id": "INV0000000140",
+    "timestamp": "2024-05-06T17:00:00",
+    "department": "妇科",
+    "charge_amount": 595.26,
+    "refund_amount": 376.12,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 78.12
+      },
+      {
+        "name": "诊查费",
+        "amount": 193.32
+      },
+      {
+        "name": "检查费",
+        "amount": 94.92
+      },
+      {
+        "name": "化验费",
+        "amount": 78.64
+      },
+      {
+        "name": "治疗费",
+        "amount": 150.26
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000110",
+    "invoice_id": "INV0000000120",
+    "timestamp": "2024-05-09T12:00:00",
+    "department": "眼科",
+    "charge_amount": 260.11,
+    "refund_amount": 260.11,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 88.04
+      },
+      {
+        "name": "诊查费",
+        "amount": 28.46
+      },
+      {
+        "name": "检查费",
+        "amount": 36.63
+      },
+      {
+        "name": "治疗费",
+        "amount": 20.39
+      },
+      {
+        "name": "手术费",
+        "amount": 86.58999999999999
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000053",
+    "invoice_id": "INV0000000053",
+    "timestamp": "2024-01-06T09:21:14",
+    "department": "耳鼻喉科",
+    "charge_amount": 1167.8,
+    "refund_amount": 747.73,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 553.55
+      },
+      {
+        "name": "诊查费",
+        "amount": 229.28
+      },
+      {
+        "name": "检查费",
+        "amount": 142.46
+      },
+      {
+        "name": "治疗费",
+        "amount": 27.49
+      },
+      {
+        "name": "药品费",
+        "amount": 215.02
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000116",
+    "invoice_id": "INV0000000141",
+    "timestamp": "2024-04-10T11:00:00",
+    "department": "外科",
+    "charge_amount": 645.89,
+    "refund_amount": 645.89,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 231.85
+      },
+      {
+        "name": "手术费",
+        "amount": 18.77
+      },
+      {
+        "name": "检查费",
+        "amount": 113.62
+      },
+      {
+        "name": "化验费",
+        "amount": 111.09
+      },
+      {
+        "name": "材料费",
+        "amount": 170.55999999999997
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000118",
+    "invoice_id": "INV0000000145",
+    "timestamp": "2024-04-14T14:00:00",
+    "department": "眼科",
+    "charge_amount": 404.01,
+    "refund_amount": 404.01,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 57.38
+      },
+      {
+        "name": "诊查费",
+        "amount": 98.78
+      },
+      {
+        "name": "检查费",
+        "amount": 57.76
+      },
+      {
+        "name": "治疗费",
+        "amount": 75.65
+      },
+      {
+        "name": "手术费",
+        "amount": 114.44
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000072",
+    "invoice_id": "INV0000000072",
+    "timestamp": "2024-01-08T16:28:27",
+    "department": "内科",
+    "charge_amount": 615.11,
+    "refund_amount": 307.7,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 89.01
+      },
+      {
+        "name": "诊查费",
+        "amount": 191.21
+      },
+      {
+        "name": "检查费",
+        "amount": 28.42
+      },
+      {
+        "name": "化验费",
+        "amount": 47.08
+      },
+      {
+        "name": "药品费",
+        "amount": 259.39
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000014",
+    "invoice_id": "INV0000000014",
+    "timestamp": "2024-01-02T15:36:44",
+    "department": "中医科",
+    "charge_amount": 1652.5,
+    "refund_amount": 1124.32,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 298.97
+      },
+      {
+        "name": "诊查费",
+        "amount": 89.01
+      },
+      {
+        "name": "检查费",
+        "amount": 394.71
+      },
+      {
+        "name": "中药费",
+        "amount": 294.1
+      },
+      {
+        "name": "针灸费",
+        "amount": 575.7099999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000125",
+    "invoice_id": "INV0000000159",
+    "timestamp": "2024-04-28T14:00:00",
+    "department": "骨科",
+    "charge_amount": 250.26,
+    "refund_amount": 250.26,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 27.96
+      },
+      {
+        "name": "诊查费",
+        "amount": 88.96
+      },
+      {
+        "name": "检查费",
+        "amount": 13.78
+      },
+      {
+        "name": "化验费",
+        "amount": 26.61
+      },
+      {
+        "name": "材料费",
+        "amount": 92.94999999999997
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000076",
+    "invoice_id": "INV0000000076",
+    "timestamp": "2024-01-08T12:16:59",
+    "department": "口腔科",
+    "charge_amount": 89.02,
+    "refund_amount": 47.09,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 13.98
+      },
+      {
+        "name": "诊查费",
+        "amount": 17.85
+      },
+      {
+        "name": "检查费",
+        "amount": 18.57
+      },
+      {
+        "name": "治疗费",
+        "amount": 13.06
+      },
+      {
+        "name": "材料费",
+        "amount": 25.559999999999988
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000123",
+    "invoice_id": "INV0000000156",
+    "timestamp": "2024-04-24T14:02:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 445.33,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 11.78
+      },
+      {
+        "name": "诊查费",
+        "amount": 56.16
+      },
+      {
+        "name": "检查费",
+        "amount": 62.39
+      },
+      {
+        "name": "治疗费",
+        "amount": 84.76
+      },
+      {
+        "name": "药品费",
+        "amount": 230.24
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000132",
+    "invoice_id": "INV0000000167",
+    "timestamp": "2024-04-16T10:34:00",
+    "department": "眼科",
+    "charge_amount": 5167.43,
+    "refund_amount": 4797.59,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 2387.6
+      },
+      {
+        "name": "诊查费",
+        "amount": 1188.47
+      },
+      {
+        "name": "检查费",
+        "amount": 421.83
+      },
+      {
+        "name": "治疗费",
+        "amount": 65.92
+      },
+      {
+        "name": "手术费",
+        "amount": 1103.6100000000004
+      }
+    ],
+    "record_type": "large_refund"
+  },
+  {
+    "patient_id": "P000011",
+    "invoice_id": "INV0000000011",
+    "timestamp": "2024-01-02T12:03:28",
+    "department": "骨科",
+    "charge_amount": 1968.47,
+    "refund_amount": 1344.13,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 974.24
+      },
+      {
+        "name": "诊查费",
+        "amount": 451.53
+      },
+      {
+        "name": "检查费",
+        "amount": 91.58
+      },
+      {
+        "name": "化验费",
+        "amount": 98.61
+      },
+      {
+        "name": "材料费",
+        "amount": 352.51000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000107",
+    "invoice_id": "INV0000000113",
+    "timestamp": "2024-04-28T12:00:00",
+    "department": "妇科",
+    "charge_amount": 904.21,
+    "refund_amount": 904.21,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 384.94
+      },
+      {
+        "name": "诊查费",
+        "amount": 174.52
+      },
+      {
+        "name": "检查费",
+        "amount": 114.68
+      },
+      {
+        "name": "化验费",
+        "amount": 25.91
+      },
+      {
+        "name": "治疗费",
+        "amount": 204.16
+      }
+    ],
+    "record_type": "equal_refund"
+  },
+  {
+    "patient_id": "P000016",
+    "invoice_id": "INV0000000016",
+    "timestamp": "2024-01-02T09:03:36",
+    "department": "口腔科",
+    "charge_amount": 620.75,
+    "refund_amount": 457.18,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 42.87
+      },
+      {
+        "name": "诊查费",
+        "amount": 264.42
+      },
+      {
+        "name": "检查费",
+        "amount": 77.91
+      },
+      {
+        "name": "治疗费",
+        "amount": 104.69
+      },
+      {
+        "name": "材料费",
+        "amount": 130.85999999999999
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000066",
+    "invoice_id": "INV0000000066",
+    "timestamp": "2024-01-07T09:50:20",
+    "department": "外科",
+    "charge_amount": 1363.03,
+    "refund_amount": 490.15,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 195.58
+      },
+      {
+        "name": "手术费",
+        "amount": 557.15
+      },
+      {
+        "name": "检查费",
+        "amount": 14.44
+      },
+      {
+        "name": "化验费",
+        "amount": 58.04
+      },
+      {
+        "name": "材料费",
+        "amount": 537.82
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000124",
+    "invoice_id": "INV0000000158",
+    "timestamp": "2024-04-26T11:04:00",
+    "department": "内科",
+    "charge_amount": 242.45,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 65.6
+      },
+      {
+        "name": "诊查费",
+        "amount": 59.51
+      },
+      {
+        "name": "检查费",
+        "amount": 28.24
+      },
+      {
+        "name": "化验费",
+        "amount": 26.12
+      },
+      {
+        "name": "药品费",
+        "amount": 62.980000000000004
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000035",
+    "invoice_id": "INV0000000035",
+    "timestamp": "2024-01-04T12:03:21",
+    "department": "皮肤科",
+    "charge_amount": 901.94,
+    "refund_amount": 377.59,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 58.5
+      },
+      {
+        "name": "诊查费",
+        "amount": 36.04
+      },
+      {
+        "name": "检查费",
+        "amount": 133.11
+      },
+      {
+        "name": "治疗费",
+        "amount": 80.13
+      },
+      {
+        "name": "药品费",
+        "amount": 594.1600000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000038",
+    "invoice_id": "INV0000000038",
+    "timestamp": "2024-01-04T15:22:45",
+    "department": "皮肤科",
+    "charge_amount": 252.02,
+    "refund_amount": 123.34,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 47.26
+      },
+      {
+        "name": "诊查费",
+        "amount": 62.6
+      },
+      {
+        "name": "检查费",
+        "amount": 33.54
+      },
+      {
+        "name": "治疗费",
+        "amount": 13.96
+      },
+      {
+        "name": "药品费",
+        "amount": 94.66000000000003
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000120",
+    "invoice_id": "INV0000000150",
+    "timestamp": "2024-04-18T14:02:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 590.65,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 152.96
+      },
+      {
+        "name": "诊查费",
+        "amount": 213.0
+      },
+      {
+        "name": "检查费",
+        "amount": 56.47
+      },
+      {
+        "name": "治疗费",
+        "amount": 75.34
+      },
+      {
+        "name": "药品费",
+        "amount": 92.87999999999994
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000098",
+    "invoice_id": "INV0000000098",
+    "timestamp": "2024-01-10T15:55:19",
+    "department": "内科",
+    "charge_amount": 1171.51,
+    "refund_amount": 919.65,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 408.11
+      },
+      {
+        "name": "诊查费",
+        "amount": 53.28
+      },
+      {
+        "name": "检查费",
+        "amount": 122.27
+      },
+      {
+        "name": "化验费",
+        "amount": 153.2
+      },
+      {
+        "name": "药品费",
+        "amount": 434.65000000000003
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000115",
+    "invoice_id": "INV0000000138",
+    "timestamp": "2024-04-30T15:00:00",
+    "department": "皮肤科",
+    "charge_amount": 351.87,
+    "refund_amount": 209.26,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 134.14
+      },
+      {
+        "name": "诊查费",
+        "amount": 65.33
+      },
+      {
+        "name": "检查费",
+        "amount": 42.18
+      },
+      {
+        "name": "治疗费",
+        "amount": 48.28
+      },
+      {
+        "name": "药品费",
+        "amount": 61.940000000000026
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000112",
+    "invoice_id": "INV0000000126",
+    "timestamp": "2024-04-20T12:00:00",
+    "department": "口腔科",
+    "charge_amount": 469.92,
+    "refund_amount": 406.61,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 106.48
+      },
+      {
+        "name": "诊查费",
+        "amount": 27.62
+      },
+      {
+        "name": "检查费",
+        "amount": 71.16
+      },
+      {
+        "name": "治疗费",
+        "amount": 106.69
+      },
+      {
+        "name": "材料费",
+        "amount": 157.96999999999997
+      }
+    ],
+    "record_type": "high_freq_refund"
+  },
+  {
+    "patient_id": "P000082",
+    "invoice_id": "INV0000000082",
+    "timestamp": "2024-01-09T11:49:18",
+    "department": "外科",
+    "charge_amount": 639.81,
+    "refund_amount": 293.72,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 103.06
+      },
+      {
+        "name": "手术费",
+        "amount": 248.41
+      },
+      {
+        "name": "检查费",
+        "amount": 115.46
+      },
+      {
+        "name": "化验费",
+        "amount": 72.64
+      },
+      {
+        "name": "材料费",
+        "amount": 100.24000000000005
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000121",
+    "invoice_id": "INV0000000152",
+    "timestamp": "2024-04-20T11:03:00",
+    "department": "皮肤科",
+    "charge_amount": 285.17,
+    "refund_amount": 0,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 40.19
+      },
+      {
+        "name": "诊查费",
+        "amount": 67.97
+      },
+      {
+        "name": "检查费",
+        "amount": 27.03
+      },
+      {
+        "name": "治疗费",
+        "amount": 20.86
+      },
+      {
+        "name": "药品费",
+        "amount": 129.12
+      }
+    ],
+    "record_type": "refund_then_charge_charge"
+  },
+  {
+    "patient_id": "P000044",
+    "invoice_id": "INV0000000044",
+    "timestamp": "2024-01-05T09:24:31",
+    "department": "外科",
+    "charge_amount": 1168.47,
+    "refund_amount": 818.76,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 85.56
+      },
+      {
+        "name": "手术费",
+        "amount": 541.28
+      },
+      {
+        "name": "检查费",
+        "amount": 126.92
+      },
+      {
+        "name": "化验费",
+        "amount": 166.14
+      },
+      {
+        "name": "材料费",
+        "amount": 248.5700000000001
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000045",
+    "invoice_id": "INV0000000045",
+    "timestamp": "2024-01-05T10:31:52",
+    "department": "皮肤科",
+    "charge_amount": 1774.68,
+    "refund_amount": 670.84,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 424.02
+      },
+      {
+        "name": "诊查费",
+        "amount": 560.81
+      },
+      {
+        "name": "检查费",
+        "amount": 36.73
+      },
+      {
+        "name": "治疗费",
+        "amount": 68.31
+      },
+      {
+        "name": "药品费",
+        "amount": 684.8100000000002
+      }
+    ],
+    "record_type": "normal"
+  },
+  {
+    "patient_id": "P000120",
+    "invoice_id": "INV0000000149",
+    "timestamp": "2024-04-18T14:00:00",
+    "department": "耳鼻喉科",
+    "charge_amount": 283.63,
+    "refund_amount": 283.63,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 136.02
+      },
+      {
+        "name": "诊查费",
+        "amount": 21.29
+      },
+      {
+        "name": "检查费",
+        "amount": 52.84
+      },
+      {
+        "name": "治疗费",
+        "amount": 34.37
+      },
+      {
+        "name": "药品费",
+        "amount": 39.10999999999999
+      }
+    ],
+    "record_type": "refund_then_charge"
+  },
+  {
+    "patient_id": "P000030",
+    "invoice_id": "INV0000000030",
+    "timestamp": "2024-01-03T09:04:52",
+    "department": "内科",
+    "charge_amount": 1830.84,
+    "refund_amount": 1099.96,
+    "items": [
+      {
+        "name": "挂号费",
+        "amount": 270.03
+      },
+      {
+        "name": "诊查费",
+        "amount": 316.91
+      },
+      {
+        "name": "检查费",
+        "amount": 332.49
+      },
+      {
+        "name": "化验费",
+        "amount": 34.07
+      },
+      {
+        "name": "药品费",
+        "amount": 877.3399999999998
+      }
+    ],
+    "record_type": "normal"
+  }
+]
